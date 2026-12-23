@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="长春学校人力资源部 FY27 半财年数据汇报：人员结构、产能人效、人力成本与分部门诊断。">
+<title>长春学校｜FY27 人力半财年数据汇报</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+:root{
+  --green:#0E4A38;--green-2:#176049;--green-3:#2E765E;--green-soft:#E8F0EB;--green-pale:#F3F7F4;
+  --gold:#BE9A3C;--gold-2:#D8BC70;--gold-text:#8A6B22;--gold-soft:#F6EEDB;--gold-pale:#FBF7EE;
+  --ink:#172A23;--muted:#5E6E66;--line:#DDE5DF;--paper:#FBFCFA;--white:#FFFFFF;
+  --red:#A9433A;--red-soft:#F8EAE7;--up:#A9433A;--down:#0E4A38;
+  --shadow:0 16px 40px rgba(14,74,56,.08);--radius:18px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Source Han Sans SC","Noto Sans CJK SC",sans-serif;font-size:15px;line-height:1.7;word-break:normal;overflow-wrap:anywhere;line-break:strict}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--green);color:#fff;padding:10px 16px;border-radius:8px}.skip:focus{top:12px}
+.topbar{position:sticky;top:0;z-index:100;height:70px;background:rgba(251,252,250,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.topbar-inner{max-width:1240px;height:100%;margin:auto;padding:0 28px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--green);color:var(--gold-2);display:grid;place-items:center;font-weight:700;font-size:13px;letter-spacing:.04em;flex:none}
+.brand-title{font-weight:650;font-size:15px;white-space:nowrap}.brand-sub{color:var(--muted);font-size:12px;letter-spacing:.06em}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
+.btn{border:1px solid var(--line);background:var(--white);color:var(--green);padding:8px 13px;border-radius:9px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:7px;transition:.2s}
+.btn:hover{background:var(--green-soft);border-color:#B8CBBF}.btn.primary{background:var(--green);border-color:var(--green);color:#fff}.btn.primary:hover{background:var(--green-2)}
+.icon{width:16px;height:16px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero{background:var(--green);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-140px;top:-220px;width:620px;height:620px;border:1px solid rgba(190,154,60,.28);border-radius:50%;box-shadow:0 0 0 80px rgba(190,154,60,.05),0 0 0 160px rgba(190,154,60,.035);pointer-events:none}
+.hero-inner{max-width:1180px;margin:auto;padding:76px 28px 54px;position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold-2);background:var(--green);font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.2;margin:18px 0 14px;font-weight:650;letter-spacing:-.02em}
+.hero-lead{max-width:760px;color:#DCE9E2;background:var(--green);font-size:16px;line-height:1.9;margin:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;color:#C7D9CF;background:var(--green);font-size:12px}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}.dot{width:5px;height:5px;border-radius:50%;background:var(--gold-2)}
+.hero-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:42px}
+.hero-kpi{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);border-radius:14px;padding:20px 20px 18px}
+.hero-kpi .label{font-size:12px;color:#C7D9CF;background:var(--green)}.hero-kpi .value{font-size:30px;font-weight:650;line-height:1.2;margin:9px 0 7px;font-variant-numeric:tabular-nums;color:#fff;background:var(--green)}.hero-kpi .value small{font-size:13px;font-weight:500;color:var(--gold-2);background:var(--green);margin-left:4px}.hero-kpi .note{font-size:12px;color:#DCE9E2;background:var(--green)}
+.main{max-width:1180px;margin:auto;padding:0 28px 70px}
+.chapter{margin-top:68px;scroll-margin-top:86px}
+.chapter-head{display:grid;grid-template-columns:86px 1fr;gap:18px;align-items:start;margin-bottom:24px}
+.chapter-no{font-size:38px;line-height:1;color:var(--gold-text);font-weight:300;font-variant-numeric:tabular-nums;padding-top:4px}
+.chapter-kicker{color:var(--green-3);font-size:12px;letter-spacing:.14em;font-weight:650;text-transform:uppercase}
+.chapter h2{font-size:26px;line-height:1.35;margin:4px 0 6px;font-weight:650}.chapter-desc{margin:0;color:var(--muted);font-size:14px}
+.section{margin-top:34px;scroll-margin-top:92px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:15px}
+.section h3{font-size:20px;margin:0;font-weight:650;line-height:1.4}.section-sub{color:var(--muted);font-size:12px;margin:4px 0 0}.tag{flex:none;border:1px solid #C9D8CF;color:var(--green);background:var(--green-pale);border-radius:99px;padding:4px 10px;font-size:12px;font-weight:600}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.card.flat{box-shadow:none}.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px}.card-title{font-size:15px;font-weight:650}.card-note{font-size:12px;color:var(--muted);margin-top:3px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.insight{border-top:3px solid var(--gold)}.insight .insight-label{font-size:12px;color:var(--green-3);font-weight:650;letter-spacing:.08em}.insight h4{font-size:18px;line-height:1.45;margin:10px 0 8px}.insight p{font-size:13px;color:var(--muted);margin:0}.insight .metric{font-size:28px;color:var(--green);font-weight:650;margin:14px 0 2px;font-variant-numeric:tabular-nums}.insight .metric small{font-size:12px;color:var(--muted);font-weight:500;margin-left:4px}
+.callout{margin-top:18px;border-left:3px solid var(--gold);background:var(--gold-pale);border-radius:0 12px 12px 0;padding:16px 18px;color:#554A2E;font-size:13px}.callout strong{color:var(--green)}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.mini-kpi{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px}.mini-kpi .label{font-size:12px;color:var(--muted)}.mini-kpi .value{font-size:24px;font-weight:650;color:var(--green);margin:5px 0;font-variant-numeric:tabular-nums}.mini-kpi .foot{font-size:12px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;color:var(--muted);margin:0 0 14px}.legend span{display:inline-flex;align-items:center;gap:6px}.swatch{width:10px;height:10px;border-radius:3px;background:var(--green)}.swatch.gold{background:var(--gold)}.swatch.pale{background:#B9CEC2}.swatch.red{background:var(--red)}
+.bar-rows{display:flex;flex-direction:column;gap:15px}.bar-row{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:center}.bar-label{font-size:12px;color:var(--ink);line-height:1.35}.bar-track{position:relative;height:22px;background:#F0F4F1;border-radius:5px;overflow:visible;margin-right:84px}.bar-fill{height:100%;border-radius:5px;background:var(--green);min-width:2px;position:relative}.bar-fill.gold{background:var(--gold)}.bar-fill.pale{background:#B9CEC2}.bar-fill.red{background:var(--red)}.bar-value{position:absolute;left:calc(100% + 7px);top:50%;transform:translateY(-50%);font-size:12px;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}.bar-row.highlight .bar-label{font-weight:700;color:var(--green)}.bar-row.highlight .bar-fill{box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.grouped .bar-row{grid-template-columns:130px 1fr;align-items:start}.grouped .bar-track{height:36px;background:transparent;overflow:visible;margin-right:60px}.grouped .bar-lane{height:14px;position:relative;background:#F0F4F1;border-radius:4px;margin:2px 0}.grouped .bar-fill{height:14px;border-radius:4px}.grouped .bar-value{font-size:12px;top:50%}
+.benchmark{display:flex;flex-direction:column;gap:9px}.bench-row{display:grid;grid-template-columns:26px 86px 1fr 72px;gap:10px;align-items:center;font-size:12px}.bench-rank{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}.bench-name{white-space:nowrap}.bench-track{height:16px;background:#F0F4F1;border-radius:4px;position:relative}.bench-fill{height:100%;border-radius:4px;background:#9DB9A9}.bench-row.highlight .bench-name{font-weight:700;color:var(--green)}.bench-row.highlight .bench-fill{background:var(--green)}.bench-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.avg-line{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--gold);z-index:2}.avg-line:after{content:attr(data-label);position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-size:12px;color:#8A6B22;white-space:nowrap;background:var(--white);padding:0 4px;border-radius:3px}.avg-line:not([data-label]):after{display:none}
+.donut-wrap{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center}.donut{width:220px;height:220px;position:relative}.donut-hole{position:absolute;inset:26px;background:var(--white);border-radius:50%}.donut-center{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.donut-center strong{font-size:32px;color:var(--green);line-height:1.1;font-variant-numeric:tabular-nums}.donut-center span{font-size:12px;color:var(--muted);margin-top:5px}.donut-legend{display:grid;grid-template-columns:1fr 1fr;gap:12px}.donut-item{display:flex;align-items:center;gap:9px;font-size:12px}.donut-dot{width:10px;height:10px;border-radius:3px;flex:none}.donut-item b{margin-left:auto;font-variant-numeric:tabular-nums}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:680px}th,td{padding:11px 12px;text-align:right;border-bottom:1px solid #E8EEE9;white-space:nowrap;font-variant-numeric:tabular-nums}th{background:var(--green-pale);color:var(--green);font-weight:650;position:sticky;top:0;z-index:1}th:first-child,td:first-child{text-align:left}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#FAFCFA}.total-row{font-weight:700;background:var(--gold-pale)}.total-row td{color:var(--green)}.pos{color:var(--up)}.neg{color:var(--down)}.muted{color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.seg{display:inline-flex;background:#EEF3EF;border-radius:9px;padding:3px}.seg button{border:0;background:transparent;color:var(--muted);font-size:12px;padding:6px 12px;border-radius:7px}.seg button.active{background:var(--white);color:var(--green);font-weight:650;box-shadow:0 2px 7px rgba(14,74,56,.08)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tab{border:1px solid var(--line);background:var(--white);color:var(--muted);padding:10px 18px;border-radius:10px;font-size:13px}.tab.active{background:var(--green);border-color:var(--green);color:#fff;font-weight:650}
+.dept-hero{display:grid;grid-template-columns:1.2fr repeat(3,.6fr);gap:14px;align-items:stretch}.dept-title{background:var(--green);color:#fff;border-radius:16px;padding:24px}.dept-title .kicker{color:var(--gold-2);font-size:12px;letter-spacing:.1em}.dept-title h3{font-size:26px;margin:9px 0}.dept-title p{margin:0;color:#D7E5DD;font-size:12px}.dept-stat{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:center}.dept-stat span{font-size:12px;color:var(--muted)}.dept-stat strong{font-size:24px;color:var(--green);font-variant-numeric:tabular-nums;line-height:1.3}.dept-stat small{font-size:12px;color:var(--muted)}
+.split-bar{height:26px;display:flex;border-radius:6px;overflow:hidden;background:#eee}.split-bar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:650}.split-bar .course{background:var(--green);color:#fff}.split-bar .hr{background:var(--gold-text);color:#fff}
+.notes{margin-top:22px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12px;line-height:1.8}.notes strong{color:var(--green)}
+details{margin-top:14px;border:1px solid var(--line);border-radius:10px;background:var(--white)}summary{cursor:pointer;padding:11px 14px;font-size:12px;color:var(--green);font-weight:600}details .table-wrap{border:0;border-top:1px solid var(--line);border-radius:0}
+.drawer-backdrop{position:fixed;inset:0;background:rgba(10,35,26,.42);z-index:150;opacity:0;pointer-events:none;transition:.25s}.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:330px;max-width:88vw;background:var(--white);z-index:160;transform:translateX(-100%);transition:.25s;padding:24px;overflow:auto}.drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.drawer-head strong{font-size:16px;color:var(--green)}.close{border:0;background:var(--green-soft);color:var(--green);width:32px;height:32px;border-radius:8px;font-size:20px;line-height:1}.drawer-group{margin:18px 0}.drawer-group>a{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--green);padding:8px 0}.drawer-group>a span{color:var(--gold-text);font-size:12px}.drawer a.sub{display:block;color:var(--muted);font-size:12px;padding:6px 0 6px 27px;border-left:1px solid var(--line);margin-left:5px}.drawer a.sub:hover,.drawer a.sub.active{color:var(--green);border-left:2px solid var(--gold);background:var(--green-pale)}
+.progress{position:fixed;top:69px;left:0;height:2px;background:var(--gold);width:0;z-index:110}
+.closing{background:var(--green);color:#fff;border-radius:22px;padding:44px;margin-top:68px;position:relative;overflow:hidden}.closing:after{content:"";position:absolute;right:-80px;bottom:-160px;width:400px;height:400px;border:1px solid rgba(190,154,60,.3);border-radius:50%;box-shadow:0 0 0 60px rgba(190,154,60,.04)}.closing h2{font-size:30px;margin:8px 0 18px;position:relative;z-index:1}.closing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:1}.closing-item{border-top:1px solid rgba(255,255,255,.2);padding-top:15px}.closing-item b{color:var(--gold-2);background:var(--green);font-size:13px}.closing-item p{color:#D7E5DD;background:var(--green);font-size:12px;margin:7px 0 0}.footer{display:flex;justify-content:space-between;gap:18px;color:var(--muted);font-size:12px;margin-top:24px;padding:0 4px}.footer span:last-child{text-align:right}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;font-size:12px;z-index:300;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:960px){.hero-kpis{grid-template-columns:repeat(2,1fr)}.grid-4,.kpi-grid{grid-template-columns:repeat(2,1fr)}.dept-hero{grid-template-columns:1fr 1fr}.dept-title{grid-column:1/-1}.grid-3{grid-template-columns:1fr}.closing-grid{grid-template-columns:1fr}.brand-sub{display:none}}
+@media(max-width:720px){.topbar-inner{padding:0 16px;gap:10px}.brand-title{font-size:13px}.top-actions .btn span{display:none}.top-actions .btn{padding:8px 10px}.hero-inner{padding:54px 18px 38px}.hero h1{font-size:34px}.hero-lead{font-size:14px}.hero-kpis{gap:10px;margin-top:30px}.hero-kpi{padding:15px}.hero-kpi .value{font-size:25px}.main{padding:0 16px 48px}.chapter{margin-top:48px}.chapter-head{grid-template-columns:50px 1fr;gap:10px}.chapter-no{font-size:28px}.chapter h2{font-size:22px}.section-head{align-items:flex-start;flex-direction:column;gap:8px}.card{padding:18px;border-radius:14px}.grid-2{grid-template-columns:1fr}.bar-row,.grouped .bar-row{grid-template-columns:92px 1fr;gap:9px}.bar-track{margin-right:70px}.grouped .bar-track{margin-right:52px}.bar-label{font-size:12px}.bar-value{font-size:12px}.bench-row{grid-template-columns:22px 70px 1fr 58px;gap:7px;font-size:12px}.donut-wrap{grid-template-columns:1fr;justify-items:center}.donut-legend{width:100%}.mini-kpi .value{font-size:21px}.dept-hero{grid-template-columns:1fr 1fr;gap:10px}.dept-stat{padding:15px}.dept-stat strong{font-size:20px}.closing{padding:28px 22px}.closing h2{font-size:24px}.footer{flex-direction:column}.footer span:last-child{text-align:left}.tabs{gap:6px}.tab{padding:8px 12px;font-size:12px}.hero-meta{gap:8px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+@media print{.topbar,.progress,.drawer,.drawer-backdrop,.top-actions,.controls,.tabs,.toast{display:none!important}.hero-inner,.main{max-width:none;padding-left:0;padding-right:0}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}.card,.hero-kpi{box-shadow:none;break-inside:avoid}.chapter{break-before:page}.section{break-inside:avoid}.closing{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar-track,.bench-track,.split-bar{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:#fff;font-size:12px}.footer{font-size:9px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark">HR</div>
+      <div><div class="brand-title">长春学校 · 人力资源部</div><div class="brand-sub">FY27 HALF-YEAR PEOPLE REPORT</div></div>
+    </div>
+    <div class="top-actions">
+      <button class="btn" id="copyBtn" type="button" title="复制当前链接"><svg class="icon" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>复制链接</span></button>
+      <button class="btn" id="printBtn" type="button" title="打印或另存为 PDF"><svg class="icon" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></svg><span>打印</span></button>
+      <button class="btn primary" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer"><svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>目录</span></button>
+    </div>
+  </div>
+</header>
+<div class="progress" id="progress"></div>
+<div class="drawer-backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" aria-label="报告目录" aria-hidden="true">
+  <div class="drawer-head"><strong>报告目录</strong><button class="close" id="closeBtn" type="button" aria-label="关闭目录">×</button></div>
+  <nav>
+    <div class="drawer-group"><a href="#summary"><span>01</span>经营摘要</a><a class="sub" href="#summary-core">核心判断</a></div>
+    <div class="drawer-group"><a href="#people"><span>02</span>人员结构</a><a class="sub" href="#people-flow">人员异动</a><a class="sub" href="#people-turnover">离职率对标</a><a class="sub" href="#people-profile">年龄 · 司龄 · 分类</a><a class="sub" href="#people-ratio">核心比率</a></div>
+    <div class="drawer-group"><a href="#productivity"><span>03</span>产能与人效</a><a class="sub" href="#prod-capacity">产能对标</a><a class="sub" href="#prod-dept">部门产能</a><a class="sub" href="#prod-type">人员类别产能</a><a class="sub" href="#prod-efficiency">人效与成本剪刀差</a></div>
+    <div class="drawer-group"><a href="#cost"><span>04</span>人力成本</a><a class="sub" href="#cost-overview">成本总览</a><a class="sub" href="#cost-detail">13 项成本明细</a><a class="sub" href="#cost-salary">薪酬达标</a></div>
+    <div class="drawer-group"><a href="#departments"><span>05</span>分部门深度分析</a><a class="sub" href="#dept-panel">部门切换诊断</a></div>
+  </nav>
+</aside>
+
+<section class="hero" aria-labelledby="report-title">
+  <div class="hero-inner">
+    <div class="eyebrow">FY27 · 202611 · HALF-YEAR REVIEW</div>
+    <h1 id="report-title">人力半财年<br>数据汇报</h1>
+    <p class="hero-lead">以学校整体数据为底稿，从人员结构、产能人效、人力成本到分部门诊断，回答“人是否稳、产出是否够、成本是否可承受”。</p>
+    <div class="hero-meta"><span><i class="dot"></i>长春学校 · 学校整体数据</span><span><i class="dot"></i>统计区间：FY27 财年 6（11）月半财年累计</span><span><i class="dot"></i>汇报日期：2026-12-30</span></div>
+    <div class="hero-kpis">
+      <div class="hero-kpi"><div class="label">期末在册</div><div class="value">661<small>人</small></div><div class="note">本期净增 37 人 · 入职/调入 77 人</div></div>
+      <div class="hero-kpi"><div class="label">全校离职率</div><div class="value">6.54<small>%</small></div><div class="note">14 所同类校最低 · 同期 10.4%</div></div>
+      <div class="hero-kpi"><div class="label">全校产能</div><div class="value">231,190<small>元/人</small></div><div class="note">同类校第 1 · 同比 −3.6%</div></div>
+      <div class="hero-kpi"><div class="label">人工成本占收比</div><div class="value">52.09<small>%</small></div><div class="note">同比 +2.38 个百分点</div></div>
+    </div>
+  </div>
+</section>
+
+<main class="main" id="main">
+  <section class="chapter" id="summary">
+    <div class="chapter-head"><div class="chapter-no">01</div><div><div class="chapter-kicker">Executive summary</div><h2>经营摘要</h2><p class="chapter-desc">先看结论，再看证据。三项核心判断对应下半财年的管理重点。</p></div></div>
+    <div class="grid-3" id="summary-core">
+      <article class="card insight"><div class="insight-label">队伍 · 稳定</div><h4>离职率处于同类校最低水平，年轻队伍仍需持续带教</h4><div class="metric">6.54%<small>全校离职率</small></div><p>教师离职率 3.85%、3–12 个月教师离职率 4.64%。3 年以下司龄占 51.1%，带教与产能爬坡是持续性任务。</p></article>
+      <article class="card insight"><div class="insight-label">产出 · 领先但转负</div><h4>产能总量同类校第 1，人效回落至第 4</h4><div class="metric">1.920<small>人效</small></div><p>全校产能 231,190 元/人，同比 −3.6%；收入 +9.7%，加权编制 +13.8%，扩编快于增收。</p></article>
+      <article class="card insight"><div class="insight-label">成本 · 承压</div><h4>成本增速快于收入，社保调整是重要但非唯一因素</h4><div class="metric">52.09%<small>占收比</small></div><p>人工成本 7,459.5 万，同比 +14.97%；剔除社保基数调整及残保金影响后成本增速 +11.16%，仍高于收入。</p></article>
+    </div>
+  </section>
+
+  <section class="chapter" id="people">
+    <div class="chapter-head"><div class="chapter-no">02</div><div><div class="chapter-kicker">People & structure</div><h2>人员结构</h2><p class="chapter-desc">661 人的结构在往哪走：人员异动、离职率、年龄与司龄、人员分类及核心比率。</p></div></div>
+
+    <div class="section" id="people-flow">
+      <div class="section-head"><div><h3>人员异动：各部门均为净增</h3><p class="section-sub">本期异动 117 人次；入职/调入 77 人、离职/调出 40 人，净增 37 人。</p></div><span class="tag">单位：人</span></div>
+      <div class="grid-2">
+        <div class="card"><div class="card-head"><div><div class="card-title">各部门人员流动</div><div class="card-note">深绿：入职/调入 · 浅绿：离职/调出</div></div></div><div class="legend"><span><i class="swatch"></i>入职/调入</span><span><i class="swatch pale"></i>离职/调出</span></div><div id="flowChart" class="grouped bar-rows"></div></div>
+        <div class="card flat"><div class="card-head"><div><div class="card-title">流动结构</div><div class="card-note">按人员类型汇总</div></div></div><div class="kpi-grid" style="grid-template-columns:repeat(3,1fr)"><div class="mini-kpi"><div class="label">教师入职/调入</div><div class="value">23</div><div class="foot">教师离职/调出 14</div></div><div class="mini-kpi"><div class="label">运营员工入职/调入</div><div class="value">40</div><div class="foot">运营员工离职/调出 21</div></div><div class="mini-kpi"><div class="label">职能员工入职/调入</div><div class="value">11</div><div class="foot">职能员工离职/调出 3</div></div></div><div class="callout">智慧学习部入职/调入 23 人为各部门最多；运营类是人员净增的主要来源。整体没有净减部门。</div></div>
+      </div>
+      <details><summary>查看人员异动数据表</summary><div class="table-wrap"><table><caption class="sr-only">各部门人员异动数据</caption><thead><tr><th>部门</th><th>入职/调入</th><th>离职/调出</th><th>净增</th></tr></thead><tbody><tr><td>素养智学部</td><td>18</td><td>11</td><td>+7</td></tr><tr><td>智慧学习部</td><td>23</td><td>12</td><td>+11</td></tr><tr><td>高中班级</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>高中一对一</td><td>17</td><td>11</td><td>+6</td></tr><tr><td>职能</td><td>13</td><td>5</td><td>+8</td></tr></tbody></table></div></details>
+    </div>
+
+    <div class="section" id="people-turnover">
+      <div class="section-head"><div><h3>离职率：14 所同类校中最低</h3><p class="section-sub">全校离职率 6.54%，比同类校均值 15.40% 低 8.9 个百分点。</p></div><span class="tag">同类校对标</span></div>
+      <div class="grid-2">
+        <div class="card"><div class="card-head"><div><div class="card-title">同类校全校离职率</div><div class="card-note">按离职率由高到低排列 · 金线为同类校均值</div></div></div><div id="turnoverChart" class="benchmark"></div></div>
+        <div class="card flat"><div class="card-head"><div><div class="card-title">三口径离职率</div><div class="card-note">当期 vs 同期</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr"><div class="mini-kpi"><div class="label">全校离职率</div><div class="value">6.54%</div><div class="foot neg">↓ 同期 10.4%</div></div><div class="mini-kpi"><div class="label">教师离职率</div><div class="value">3.85%</div><div class="foot neg">↓ 同期 6.2%</div></div><div class="mini-kpi"><div class="label">3–12 个月教师离职率</div><div class="value">4.64%</div><div class="foot neg">↓ 同期 5.2%</div></div></div><div class="callout"><strong>分部门教师离职率：</strong>素养智学 3.6%、智慧学习 4.9%、高中班级 0.0%、高中一对一 4.5%。</div></div>
+      </div>
+    </div>
+
+    <div class="section" id="people-profile">
+      <div class="section-head"><div><h3>年龄、司龄与人员分类</h3><p class="section-sub">95 后已成第一大人群；3 年以下司龄占 51.1%；教师类占比 60.7%。</p></div><span class="tag">在册 661 人</span></div>
+      <div class="grid-2">
+        <div class="card"><div class="card-head"><div><div class="card-title">年龄结构</div><div class="card-note">95 后与 00 后合计 413 人，占 62.5%</div></div></div><div class="donut-wrap"><div class="donut" id="ageDonut" role="img" aria-label="年龄结构：90前98人，90后150人，95后251人，00后162人"></div><div class="donut-legend" id="ageLegend"></div></div></div>
+        <div class="card"><div class="card-head"><div><div class="card-title">司龄结构</div><div class="card-note">3 年以下共 338 人，占 51.1%</div></div></div><div id="tenureChart" class="bar-rows"></div><div class="callout">1–3 年司龄 197 人，占 29.8%，是最大司龄区间；持续带教与产能爬坡仍需作为常态化工作。</div></div>
+      </div>
+      <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">员工分类</div><div class="card-note">教师类 401 人 · 运营类 186 人 · 职能类 66 人 · 一级管理者 8 人</div></div></div><div id="categoryChart" class="bar-rows"></div><div class="callout">120 人（18.2%）为“兼任”型角色，其中员工兼教师 95 人、管理者兼教师 25 人，业务骨干兼任管理的组织形态明显。</div></div>
+    </div>
+
+    <div class="section" id="people-ratio">
+      <div class="section-head"><div><h3>核心比率：管理幅度扩大，人才质量改善</h3><p class="section-sub">六项比率三升、一平、两降；职能服务比变化最大。</p></div><span class="tag">当期 vs 同期</span></div>
+      <div class="kpi-grid"><div class="mini-kpi"><div class="label">兵官比</div><div class="value">8.18</div><div class="foot">同期 7.30 · 同比 +12.1%</div></div><div class="mini-kpi"><div class="label">教师员工比</div><div class="value">1.51</div><div class="foot">较同期 −0.03</div></div><div class="mini-kpi"><div class="label">优秀学历占比</div><div class="value">45.1%</div><div class="foot">同期 41.0% · +4.1pp</div></div><div class="mini-kpi"><div class="label">职能服务比</div><div class="value">1 : 14.6</div><div class="foot">同比 +13.2%</div></div><div class="mini-kpi"><div class="label">男性占比</div><div class="value">26.3%</div><div class="foot">较同期 −0.3pp</div></div><div class="mini-kpi"><div class="label">全日制占比</div><div class="value">99.1%</div><div class="foot">与同期持平</div></div></div>
+      <div class="callout">新教师优秀学历占比 95.2%（20/21 人达标），高于同类校均值 91.3% 共 3.9 个百分点；招聘基数 21 人，同类校中位数约 47 人，小样本下应关注持续改善。</div>
+    </div>
+  </section>
+
+  <section class="chapter" id="productivity">
+    <div class="chapter-head"><div class="chapter-no">03</div><div><div class="chapter-kicker">Productivity & efficiency</div><h2>产能与人效</h2><p class="chapter-desc">产能领先、人效掉队：同类校位置、部门与人员产出，以及收入与人工成本的投入产出关系。</p></div></div>
+
+    <div class="section" id="prod-capacity">
+      <div class="section-head"><div><h3>产能：总量同类校第 1，但同比转负</h3><p class="section-sub">全校 231,190 元/人，高于同类校均值 185,068 元/人 24.9%。</p></div><span class="tag">单位：元/人</span></div>
+      <div class="card"><div class="card-head"><div><div class="card-title">同类校产能对标</div><div class="card-note">金线为同类校均值 · 可切换本期/同期</div></div><div class="seg" role="group" aria-label="产能口径切换"><button type="button" class="active" data-period="current" aria-pressed="true">本期</button><button type="button" data-period="prior" aria-pressed="false">同期</button></div></div><div id="capacityChart" class="benchmark"></div><div class="legend" style="margin-top:18px"><span><i class="swatch"></i>长春学校</span><span><i class="swatch pale"></i>其他同类校</span><span><i class="swatch gold"></i>同类校均值</span></div></div>
+      <div class="kpi-grid" style="margin-top:16px"><div class="mini-kpi"><div class="label">全校产能</div><div class="value">231,190</div><div class="foot neg">同期 239,828 · 同比 −3.6%</div></div><div class="mini-kpi"><div class="label">教师产能</div><div class="value">381,736</div><div class="foot neg">同期 402,872 · 同比 −5.2%</div></div><div class="mini-kpi"><div class="label">运营产能</div><div class="value">817,015</div><div class="foot pos">同期 806,117 · 同比 +1.4%</div></div><div class="mini-kpi"><div class="label">收入 / 加权编制</div><div class="value">+9.7% / +13.8%</div><div class="foot">编制增速快于收入 4.1pp</div></div></div>
+    </div>
+
+    <div class="section" id="prod-dept">
+      <div class="section-head"><div><h3>部门产能：三部门同步回落</h3><p class="section-sub">智慧学习部降幅最小；素养智学与高中部扩编快于增收。</p></div><span class="tag">单位：元/人</span></div>
+      <div class="grid-2"><div class="card"><div class="card-head"><div><div class="card-title">部门整体产能</div><div class="card-note">深绿：本期 · 浅绿：同期</div></div></div><div class="legend"><span><i class="swatch"></i>本期</span><span><i class="swatch pale"></i>同期</span></div><div id="deptCapacityChart" class="grouped bar-rows"></div></div><div class="card flat"><div class="card-head"><div><div class="card-title">量价账</div><div class="card-note">收入、编制与产能的关系</div></div></div><div class="table-wrap"><table><thead><tr><th>部门</th><th>当期产能</th><th>同比</th><th>收入</th><th>加权编制</th></tr></thead><tbody><tr><td>素养智学部</td><td>331,229</td><td class="neg">−4.71%</td><td>7,753.0 万</td><td>234.07</td></tr><tr><td>智慧学习部</td><td>322,357</td><td class="neg">−1.68%</td><td>3,276.2 万</td><td>101.63</td></tr><tr><td>高中部</td><td>151,617</td><td class="neg">−3.72%</td><td>3,290.3 万</td><td>217.02</td></tr></tbody></table></div><div class="callout">素养智学收入 +8.3%、加权编制 +13.7%；高中班级收入 +2.5%、加权编制 +19.0%，是部门产能回落的主要背景。</div></div></div>
+    </div>
+
+    <div class="section" id="prod-type">
+      <div class="section-head"><div><h3>人员类别产能：降幅集中在高中班级教师</h3><p class="section-sub">高中班级教师产能 742,794 → 541,046 元/人，同比 −27.2%。</p></div><span class="tag">FY25–FY27</span></div>
+      <div class="card"><div class="table-wrap"><table><caption class="sr-only">各类人员产能，单位元每人</caption><thead><tr><th>人员类别</th><th>FY25</th><th>FY26</th><th>FY27</th><th>FY27 同比</th></tr></thead><tbody id="typeCapacityBody"></tbody></table></div><div class="callout"><strong>关键变化：</strong>高中班级教师人数由 20.25 P 增至 28.5 P（含教师调动），收入仅 +2.5%，导致人均产能显著下降；小学教师 −10.9% 亦需关注。亮点在小学运营 +8.8%、高中一对一运营 +4.0%、高中一对一教师 +3.6%。</div></div>
+    </div>
+
+    <div class="section" id="prod-efficiency">
+      <div class="section-head"><div><h3>人效：1.920，同类校第 4</h3><p class="section-sub">人效 = 收入 ÷ 人工成本；分母增速快于分子，投入产出比回落。</p></div><span class="tag">单位：元收入/元人工成本</span></div>
+      <div class="grid-2"><div class="card"><div class="card-head"><div><div class="card-title">同类校人效对标</div><div class="card-note">金线为同类校均值 1.834</div></div></div><div id="efficiencyChart" class="benchmark"></div></div><div class="card flat"><div class="card-head"><div><div class="card-title">成本剪刀差</div><div class="card-note">累计收入 14,319.5 万 · 人工成本 7,459.5 万</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">收入增速</div><div class="value pos">+9.7%</div><div class="foot">FY27 半财年累计</div></div><div class="mini-kpi"><div class="label">人工成本增速</div><div class="value pos">+15.0%</div><div class="foot">含社保调整影响</div></div><div class="mini-kpi"><div class="label">剔除社保后成本增速</div><div class="value">+11.2%</div><div class="foot">仍高于收入增速</div></div><div class="mini-kpi"><div class="label">剔除社保后人效</div><div class="value">1.985</div><div class="foot neg">同比 −1.3%</div></div></div><div class="callout">社保基数补缴 141 万、残保金 71 万（同期 48 万）、基数调整费用 84 万，是成本增速的重要影响因素，但不是唯一原因。</div></div></div>
+      <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">板块人效对照</div><div class="card-note">人工效益 = 收入 ÷ 人工成本</div></div></div><div class="table-wrap"><table><thead><tr><th>板块</th><th>人工效益</th><th>剔除社保后</th><th>同期</th><th>收入增速</th><th>成本增速</th><th>剔除后成本增速</th><th>编制增速</th></tr></thead><tbody><tr><td>素养智学部</td><td>2.37</td><td>2.44</td><td>2.47</td><td>+8.35%</td><td class="pos">+13.13%</td><td>+9.63%</td><td>+13.7%</td></tr><tr><td>智慧学习部</td><td>2.35</td><td>2.42</td><td>2.41</td><td>+13.55%</td><td class="pos">+16.21%</td><td>+13.09%</td><td>+15.49%</td></tr><tr><td>高中班级</td><td>2.04</td><td>2.09</td><td>2.14</td><td>+2.51%</td><td class="pos">+7.24%</td><td>+4.98%</td><td>+18.99%</td></tr><tr><td>高中一对一</td><td>1.42</td><td>1.48</td><td>1.47</td><td>+16.10%</td><td class="pos">+20.09%</td><td>+15.61%</td><td>+11.95%</td></tr><tr class="total-row"><td>整体</td><td>1.92</td><td>1.99</td><td>2.01</td><td>+9.72%</td><td>+14.97%</td><td>+11.16%</td><td>+13.8%</td></tr></tbody></table></div></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="cost">
+    <div class="chapter-head"><div class="chapter-no">04</div><div><div class="chapter-kicker">People cost</div><h2>人力成本</h2><p class="chapter-desc">钱花在哪、花得值不值：成本总览、13 项费用明细与教师薪酬达标情况。</p></div></div>
+
+    <div class="section" id="cost-overview">
+      <div class="section-head"><div><h3>累计成本总览：占收 52.09%，增速快于收入</h3><p class="section-sub">课酬与人力费两条成本线同步上涨，发放率 85.24%。</p></div><span class="tag">单位：万元</span></div>
+      <div class="grid-2"><div class="card"><div class="card-head"><div><div class="card-title">两条成本线</div><div class="card-note">深绿：当期 · 浅绿：同期</div></div></div><div class="legend"><span><i class="swatch"></i>当期</span><span><i class="swatch pale"></i>同期</span></div><div id="costLineChart" class="grouped bar-rows"></div></div><div class="card flat"><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">人工成本</div><div class="value">7,460 万</div><div class="foot pos">同比 +14.97%</div></div><div class="mini-kpi"><div class="label">占收比</div><div class="value">52.09%</div><div class="foot">同期 49.72% · +2.38pp</div></div><div class="mini-kpi"><div class="label">课酬</div><div class="value">4,453 万</div><div class="foot pos">同比 +16.65%</div></div><div class="mini-kpi"><div class="label">人力资源费</div><div class="value">3,007 万</div><div class="foot pos">同比 +12.56%</div></div></div><div class="callout">剔除社保基数调整及残保金影响后，人工成本占收比 50.37%；课酬增速 13.08%、人力费增速 8.41%。课酬增速仍高于收入 +9.7%。</div></div></div>
+    </div>
+
+    <div class="section" id="cost-detail">
+      <div class="section-head"><div><h3>成本明细：五险一金是最大异动项</h3><p class="section-sub">13 个科目中 10 项同比增长；整体成本同比 +14.97%。</p></div><span class="tag">可筛选 · 可排序</span></div>
+      <div class="card"><div class="controls"><div class="seg" role="group" aria-label="费用类型筛选"><button type="button" class="active" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="课酬" aria-pressed="false">课酬</button><button type="button" data-filter="人力费" aria-pressed="false">人力费</button></div><span class="muted" id="costCount" style="font-size:12px;align-self:center"></span></div><div class="table-wrap"><table id="costTable"><caption class="sr-only">人力成本13项明细，金额单位万元</caption><thead><tr><th data-sort="type">一级分类</th><th>二级分类</th><th data-sort="budget">预算 ↕</th><th data-sort="actual">实际费用 ↕</th><th data-sort="prior">同期费用</th><th data-sort="payout">发放比例</th><th data-sort="share">占收比</th><th data-sort="yoy">同比</th><th data-sort="adjusted">同比（剔除影响）</th></tr></thead><tbody id="costBody"></tbody></table></div><div class="notes"><strong>口径：</strong>金额单位为万元，占收比以收入 14,319.5 万为分母；“同比（剔除影响）”为剔除社保基数调整及残保金影响后的增速。五险一金合计 873 万、同比 +48.73%，含社保基数补缴 141 万、残保金 71 万（同期 48 万）、基数调整费用 84 万。补助超发部分包括赔偿金、补计提、项目调整及小学绩效补助，均已包含在实际费用中。分项金额四舍五入后，其合计与总额可能存在 0.01 万尾差。</div></div>
+    </div>
+
+    <div class="section" id="cost-salary">
+      <div class="section-head"><div><h3>薪酬达标率：72.00%，短板在智慧学习部</h3><p class="section-sub">3–24 个月全日制班课教师，25 人中 18 人达标；对标 FY27 三类城市达标线。</p></div><span class="tag">汇总展示 · 不含个人明细</span></div>
+      <div class="grid-2"><div class="card"><div class="card-head"><div><div class="card-title">各部门达标率</div><div class="card-note">深绿：达标 · 浅绿：未达标</div></div></div><div class="legend"><span><i class="swatch"></i>达标</span><span><i class="swatch pale"></i>未达标</span></div><div id="salaryChart" class="bar-rows"></div><div class="callout">智慧学习部达标率 53.85%，是主要短板；高中班级 100%，素养智学部 88.89%。</div></div><div class="card flat"><div class="card-head"><div><div class="card-title">薪酬达标线</div><div class="card-note">单位：元</div></div></div><div class="table-wrap"><table><thead><tr><th>学历档</th><th>月均达标线</th><th>年度达标线</th></tr></thead><tbody><tr><td>清北 & QS30</td><td>25,000</td><td>300,000</td></tr><tr><td>985 & QS50</td><td>13,333</td><td>165,317</td></tr><tr><td>211 & QS100</td><td>10,000</td><td>120,000</td></tr></tbody></table></div></div></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="departments">
+    <div class="chapter-head"><div class="chapter-no">05</div><div><div class="chapter-kicker">Department deep dive</div><h2>分部门深度分析</h2><p class="chapter-desc">素养智学、智慧学习、高中班级、高中一对一：教师产能、人力成本与薪酬达标横向诊断。</p></div></div>
+    <div class="section" id="dept-panel">
+      <div class="tabs" role="tablist" aria-label="部门切换"><button class="tab active" id="tab-suyang" type="button" role="tab" aria-selected="true" aria-controls="deptContent" data-dept="suyang">素养智学</button><button class="tab" id="tab-zhihui" type="button" role="tab" aria-selected="false" aria-controls="deptContent" data-dept="zhihui">智慧学习</button><button class="tab" id="tab-gaozhong-class" type="button" role="tab" aria-selected="false" aria-controls="deptContent" data-dept="gaozhongClass">高中班级</button><button class="tab" id="tab-gaozhong-1v1" type="button" role="tab" aria-selected="false" aria-controls="deptContent" data-dept="gaozhong1v1">高中一对一</button></div>
+      <div id="deptContent" role="tabpanel" aria-labelledby="tab-suyang"></div>
+    </div>
+  </section>
+
+  <footer class="footer"><span>数据来源：《FY27-11月-半财年数据-已更新-1222.pptx》｜长春学校人力资源部</span><span>统计口径：FY27 财年 6（11）月半财年累计｜汇报日期：2026-12-30</span></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $ = (s, root=document) => root.querySelector(s);
+const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+const nf = new Intl.NumberFormat("zh-CN");
+const fmt = (n, d=0) => Number(n).toLocaleString("zh-CN", {minimumFractionDigits:d, maximumFractionDigits:d});
+const pct = (n, d=1) => `${Number(n).toFixed(d)}%`;
+const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const flowData = [
+  {name:"素养智学部",in:18,out:11},{name:"智慧学习部",in:23,out:12},{name:"高中班级",in:6,out:1},{name:"高中一对一",in:17,out:11},{name:"职能",in:13,out:5}
+];
+const turnoverData = [
+  ["佛山",21.263],["镇江",20.081],["宁波",19.258],["天津",18.109],["南昌",17.348],["无锡",17.247],["石家庄",16.651],["郑州",14.937],["青岛",14.348],["长沙",14.181],["大连",13.451],["福州",11.904],["兰州",8.866],["长春",6.537]
+];
+const capacityData = [
+  ["长春",231190,239828],["南昌",226177,218095],["无锡",216749,205712],["长沙",200875,199540],["福州",195715,219869],["兰州",181259,183820],["宁波",178593,206356],["青岛",177836,195788],["郑州",176690,179029],["镇江",172337,206478],["佛山",169740,176718],["石家庄",160144,144011],["大连",156230,154462],["天津",147424,172544]
+];
+const efficiencyData = [
+  ["无锡",2.030,2.110],["镇江",2.020,2.043],["兰州",2.017,2.132],["长春",1.920,2.011],["南昌",1.918,1.880],["长沙",1.908,2.022],["佛山",1.857,1.956],["郑州",1.855,1.922],["石家庄",1.820,1.785],["福州",1.814,2.086],["青岛",1.719,1.981],["天津",1.695,1.895],["大连",1.566,1.750],["宁波",1.544,1.889]
+];
+const typeCapacity = [
+  ["小学运营",873162,967645,1052439],["小学教师",461467,542444,483352],["初中运营",552028,786878,786294],["初中教师",522974,562055,546341],["高中班级运营",648347,663599,683300],["高中班级教师",592630,742794,541046],["高中一对一运营",415873,423408,440395],["高中一对一教师",144985,133662,138485]
+];
+const costRows = [
+  {type:"课酬",name:"底薪",budget:498.84,actual:418.19,prior:337.04,payout:83.83,share:2.92,yoy:24.08,adjusted:24.08},
+  {type:"课酬",name:"课时课酬",budget:3981.17,actual:3457.71,prior:3043.46,payout:86.85,share:24.15,yoy:13.61,adjusted:13.61},
+  {type:"课酬",name:"五险一金",budget:500.63,actual:440.37,prior:274.84,payout:87.96,share:3.08,yoy:60.23,adjusted:10.68},
+  {type:"课酬",name:"课酬补助",budget:182.66,actual:126.38,prior:147.92,payout:69.19,share:0.88,yoy:-14.56,adjusted:-14.56},
+  {type:"课酬",name:"保底/其他",budget:26.00,actual:10.00,prior:13.77,payout:38.48,share:0.07,yoy:-27.34,adjusted:-27.34},
+  {type:"人力费",name:"底薪",budget:1165.96,actual:1015.32,prior:885.12,payout:87.08,share:7.09,yoy:14.71,adjusted:14.71},
+  {type:"人力费",name:"月绩效",budget:420.83,actual:302.23,prior:280.26,payout:71.82,share:2.11,yoy:7.84,adjusted:7.84},
+  {type:"人力费",name:"月奖金",budget:347.10,actual:251.82,prior:249.73,payout:72.55,share:1.76,yoy:0.84,adjusted:0.84},
+  {type:"人力费",name:"五险一金",budget:495.14,actual:432.41,prior:312.00,payout:87.33,share:3.02,yoy:38.59,adjusted:2.25},
+  {type:"人力费",name:"补助",budget:26.87,actual:43.10,prior:35.50,payout:160.38,share:0.30,yoy:21.41,adjusted:21.41},
+  {type:"人力费",name:"福利性费用",budget:257.53,actual:225.95,prior:292.75,payout:87.74,share:1.58,yoy:-22.82,adjusted:-22.82},
+  {type:"人力费",name:"劳务费",budget:344.29,actual:287.52,prior:207.35,payout:83.51,share:2.01,yoy:38.66,adjusted:38.66},
+  {type:"人力费",name:"奖金包",budget:504.16,actual:448.56,prior:408.71,payout:88.97,share:3.13,yoy:9.75,adjusted:9.75}
+];
+
+function groupedBars(el, data, series, max, unit=""){
+  el.innerHTML = data.map(d => `<div class="bar-row"><div class="bar-label">${esc(d.name)}</div><div class="bar-track">${series.map(s => `<div class="bar-lane"><div class="bar-fill ${s.cls||""}" style="width:${Math.max(0,Math.min(100,d[s.key]/max*100))}%"><span class="bar-value">${fmt(d[s.key])}${unit?` ${unit}`:""}</span></div></div>`).join("")}</div></div>`).join("");
+}
+function barRows(el, data, max, opts={}){
+  el.innerHTML = data.map(d => `<div class="bar-row ${d.highlight?"highlight":""}"><div class="bar-label">${esc(d.name)}</div><div class="bar-track"><div class="bar-fill ${d.cls||""}" style="width:${Math.max(0,Math.min(100,d.value/max*100))}%"><span class="bar-value">${d.label||fmt(d.value)}</span></div></div></div>`).join("");
+}
+function benchmark(el, data, avg, opts={}){
+  const max = Math.max(...data.map(d => d.value)) * 1.08;
+  el.innerHTML = data.map((d,i) => `<div class="bench-row ${d.highlight?"highlight":""}"><div class="bench-rank">${i+1}</div><div class="bench-name">${esc(d.name)}</div><div class="bench-track"><div class="bench-fill" style="width:${d.value/max*100}%"></div><div class="avg-line" style="left:${avg/max*100}%" ${i===0?`data-label="均值 ${opts.avgLabel||fmt(avg,opts.decimals||0)}"`:""}></div></div><div class="bench-val">${opts.format?opts.format(d.value):fmt(d.value,opts.decimals||0)}</div></div>`).join("");
+}
+
+function renderFlow(){ groupedBars($("#flowChart"),flowData,[{key:"in",cls:""},{key:"out",cls:"pale"}],25); }
+function renderTurnover(){ benchmark($("#turnoverChart"),turnoverData.map(([name,value])=>({name,value,highlight:name==="长春"})).sort((a,b)=>b.value-a.value),15.40,{decimals:2,avgLabel:"15.40%",format:v=>`${v.toFixed(2)}%`}); }
+function renderAge(){
+  const data=[{name:"90前",value:98,color:"#9DB9A9"},{name:"90后",value:150,color:"#5F9078"},{name:"95后",value:251,color:"#0E4A38"},{name:"00后",value:162,color:"#BE9A3C"}];
+  const total=data.reduce((s,d)=>s+d.value,0); let offset=0;
+  const stops=data.map(d=>{const start=offset;offset+=d.value/total*100;return `${d.color} ${start}% ${offset}%`;}).join(",");
+  $("#ageDonut").innerHTML=`<div class="donut-hole"></div><div class="donut-center"><strong>661</strong><span>在册人数</span></div>`;
+  $("#ageDonut").style.background=`conic-gradient(${stops})`;
+  $("#ageDonut").style.borderRadius="50%";
+  $("#ageLegend").innerHTML=data.map(d=>`<div class="donut-item"><i class="donut-dot" style="background:${d.color}"></i><span>${d.name}</span><b>${d.value} · ${(d.value/total*100).toFixed(1)}%</b></div>`).join("");
+}
+function renderTenure(){ barRows($("#tenureChart"),[{name:"<6月",value:64},{name:"6–12月",value:77},{name:"1–3年",value:197},{name:"3–5年",value:98},{name:"5–10年",value:129},{name:"≥10年",value:96}],220,{ }); }
+function renderCategory(){ barRows($("#categoryChart"),[{name:"一级管理者",value:8},{name:"运营管理者",value:30},{name:"运营员工",value:156},{name:"职能管理者",value:9},{name:"职能员工",value:57},{name:"管理者兼教师",value:25},{name:"员工兼教师",value:95},{name:"教师",value:281,highlight:true}],300); }
+function renderCapacity(period="current"){
+  const idx=period==="current"?1:2;
+  const data=capacityData.map(([name,current,prior])=>({name,value:idx===1?current:prior,highlight:name==="长春"})).sort((a,b)=>b.value-a.value);
+  const avg=capacityData.reduce((sum,row)=>sum+row[idx],0)/capacityData.length;
+  benchmark($("#capacityChart"),data,avg,{avgLabel:fmt(avg),format:v=>fmt(v)});
+}
+function renderDeptCapacity(){ groupedBars($("#deptCapacityChart"),[{name:"小学部",current:331229,prior:347591},{name:"初中部",current:322357,prior:327866},{name:"高中班级",current:301954,prior:350484},{name:"高中一对一",current:105355,prior:101591}],[{key:"current"},{key:"prior",cls:"pale"}],380000); }
+function renderTypeCapacity(){
+  $("#typeCapacityBody").innerHTML=typeCapacity.map(([name,fy25,fy26,fy27])=>{const yoy=(fy27/fy26-1)*100;return `<tr><td>${name}</td><td>${fmt(fy25)}</td><td>${fmt(fy26)}</td><td><strong>${fmt(fy27)}</strong></td><td class="${yoy<0?"neg":"pos"}">${yoy<0?"▼":"▲"} ${Math.abs(yoy).toFixed(1)}%</td></tr>`;}).join("");
+}
+function renderEfficiency(){ benchmark($("#efficiencyChart"),efficiencyData.map(([name,current])=>({name,value:current,highlight:name==="长春"})).sort((a,b)=>b.value-a.value),1.834,{decimals:3,avgLabel:"1.834"}); }
+function renderCostLine(){ groupedBars($("#costLineChart"),[{name:"课酬",current:4452.65,prior:3817.03},{name:"人力资源费",current:3006.90,prior:2671.44}],[{key:"current"},{key:"prior",cls:"pale"}],5000); }
+function renderSalary(){
+  const data=[{name:"素养智学部",value:88.89},{name:"智慧学习部",value:53.85},{name:"高中班级",value:100},{name:"合计整体",value:72,highlight:true}];
+  $("#salaryChart").innerHTML=data.map(d=>`<div class="bar-row ${d.highlight?"highlight":""}"><div class="bar-label">${d.name}</div><div class="bar-track"><div class="bar-fill" style="width:${d.value}%"><span class="bar-value">${d.value.toFixed(2)}%</span></div></div></div>`).join("")+`<div class="notes">未达标率分别为 11.11%、46.15%、0.00%、28.00%；达标与未达标人数比例见原始 PPT 第 19 页。</div>`;
+}
+let costFilter="all", costSort="actual", costDir="desc";
+function renderCost(){
+  let rows=costRows.filter(r=>costFilter==="all"||r.type===costFilter);
+  rows=[...rows].sort((a,b)=>{const x=a[costSort],y=b[costSort];return (typeof x==="string"?x.localeCompare(y,"zh-CN"):x-y)*costDir;});
+  $("#costBody").innerHTML=rows.map(r=>`<tr><td>${r.type}</td><td>${r.name}</td><td>${fmt(r.budget,2)}</td><td><strong>${fmt(r.actual,2)}</strong></td><td>${fmt(r.prior,2)}</td><td>${fmt(r.payout,2)}%</td><td>${fmt(r.share,2)}%</td><td class="${r.yoy<0?"neg":"pos"}">${r.yoy<0?"▼":"▲"} ${Math.abs(r.yoy).toFixed(2)}%</td><td class="${r.adjusted<0?"neg":"pos"}">${r.adjusted<0?"▼":"▲"} ${Math.abs(r.adjusted).toFixed(2)}%</td></tr>`).join("")+`<tr class="total-row"><td>合计</td><td>13 项</td><td>8,751.19</td><td>7,459.55</td><td>6,488.46</td><td>85.24%</td><td>52.09%</td><td>▲ 14.97%</td><td>▲ 11.16%</td></tr>`;
+  $("#costCount").textContent=`显示 ${rows.length} 项 · 合计行固定展示`;
+}
+
+const departments={
+  suyang:{name:"素养智学部",en:"SUYANG",lead:"收入第一支柱，扩编快于增收；教师产能与小学素质薪酬是主要关注点。",revenue:"7,753.0 万",cost:"42.28%",efficiency:"2.37",capacity:"33.12 万",capacityYoY:"−4.7%",teacherCapacity:"48.3 万",teacherYoY:"−10.89%",teachers:"160.40 P",course:2310.96,hr:966.70,adjustedCost:"40.97%",costGrowth:"13.1%",adjustedGrowth:"9.6%",headcountGrowth:"13.7%",subjects:[["小学英语",596719,549380,"86.0%"],["小学语文",550144,329656,"7.5%"],["小学数学",418573,356038,"5.7%"],["小学书法",47764,75560,"0.5%"],["小学科创",67724,61341,"0.3%"]],teacherCompliance:"82.17%",staffCompliance:"85.19%",compliance:[["小低英语",67,55,"82.09%"],["小高英语",55,53,"96.36%"],["小学数学",11,9,"81.82%"],["小学语文",16,10,"62.50%"],["小学素质",8,2,"25.00%"],["顾问",32,25,"78.13%"],["市场",16,15,"93.75%"],["社群",4,4,"100.00%"],["新媒体",2,2,"100.00%"]],notes:["小学英语贡献 86.0% 收入，是绝对支柱；科创与书法合计仅占 0.8%，小样本同比不宜过度解读。","收入 +8.3%、教师加权人数 +21.6%，扩编明显快于增收。","课时课酬 1,730.08 万，占课酬 75%；班均 22.03 → 18.60，同比下降 15.57%。","满班奖方案调整产生课酬差值 85.92 万，对部门成本增速影响 2.99%。"]},
+  zhihui:{name:"智慧学习部",en:"ZHIHUI",lead:"收入增速较高，但编制与成本增速更快；初中语文薪酬达标率是主要短板。",revenue:"3,276.2 万",cost:"42.54%",efficiency:"2.35",capacity:"32.24 万",capacityYoY:"−1.7%",teacherCapacity:"54.6 万",teacherYoY:"−2.80%",teachers:"59.97 P",course:898.76,hr:495.08,adjustedCost:"41.40%",costGrowth:"16.2%",adjustedGrowth:"13.1%",headcountGrowth:"15.4%",subjects:[["初中物理",419350,980625,"18.4%"],["初中英语",703975,542102,"49.1%"],["初中数学",448868,437887,"16.7%"],["初中语文",435351,443462,"15.8%"]],teacherCompliance:"79.66%",staffCompliance:"84.85%",compliance:[["初中英语",31,26,"83.87%"],["初中数学",11,10,"90.91%"],["初中语文",10,5,"50.00%"],["初中物理",7,6,"85.71%"],["顾问",22,20,"90.91%"],["市场",7,5,"71.43%"],["社群",3,3,"100.00%"],["新媒体",1,0,"0.00%"]],notes:["初中物理人均产能 98.1 万元为全部门最高，同期 6 P → 当期 6.2 P，由收入 251.6 → 604.7 万拉动。","初中英语占部门收入 49.1%，教师 24 → 29.7 P，收入 1,689.5 → 1,608.2 万，产能同比下降 23.0%。","收入 +13.6%、加权教师人数 +16.8%，略有错配。","满班奖方案调整产生课酬差值 21.05 万，对成本增速影响 1.76%；班均 19.64 → 18.00。"]},
+  gaozhongClass:{name:"高中班级",en:"GAOZHONG CLASS",lead:"收入平稳但编制快速增长，教师产能降幅最大；课时课酬与班均下降需重点关注。",revenue:"1,542.0 万",cost:"48.93%",efficiency:"2.04",capacity:"30.20 万",capacityYoY:"−13.8%",teacherCapacity:"54.1 万",teacherYoY:"−27.2%",teachers:"28.50 P",course:459.23,hr:295.19,adjustedCost:"47.89%",costGrowth:"7.2%",adjustedGrowth:"5.0%",headcountGrowth:"19.0%",subjects:[["高中英语",787243,770321,"—"],["高中数学",700837,450943,"—"],["高中语文",494573,434452,"—"],["高中物理",2210173,590693,"—"],["高中化学",460236,376943,"—"]],teacherCompliance:"59.24%",staffCompliance:"83.33%",complianceScope:"高中部合计（班级 + 一对一）",compliance:[["高中英语",9,6,"66.67%"],["高中数学",6,5,"83.33%"],["高中语文",1,1,"100.00%"],["高中物理",4,4,"100.00%"],["高中化学",5,5,"100.00%"],["高中生物",1,1,"100.00%"],["高中一对一",131,71,"54.20%"],["顾问",26,20,"76.92%"],["学管",12,11,"91.67%"],["市场",5,4,"80.00%"],["社群",4,4,"100.00%"],["新媒体",1,1,"100.00%"]],notes:["收入 +2.5%、加权编制 +19.0%，教师人数 20.25 P → 28.5 P，人均产能 742,794 → 541,046 元。","课时课酬 421.03 万，占部门收入 27.30%；班均 20.60 → 17.94，同比下降 12.9%。","薪酬达标口径中，高中班级 6 个科目有 4 个 100% 满标；高中英语 9 人中 6 人达标。","高中生物为当期新增学科（1 P · 22.2 万），同期无教师，同比不可比。"]},
+  gaozhong1v1:{name:"高中一对一",en:"GAOZHONG 1-TO-1",lead:"收入占比 53.1%，成本占收比最高；剔除社保影响后人效与同期基本持平。",revenue:"1,748.4 万",cost:"70.41%",efficiency:"1.42",capacity:"10.54 万",capacityYoY:"+3.7%",teacherCapacity:"13.8 万",teacherYoY:"+3.6%",teachers:"126.20 P",course:783.70,hr:447.34,adjustedCost:"67.78%",costGrowth:"20.1%",adjustedGrowth:"15.6%",headcountGrowth:"12.0%",subjects:[["高中一对一",133662,138485,"53.1%"]],teacherCompliance:"59.24%",staffCompliance:"83.33%",complianceScope:"高中部合计（班级 + 一对一）",compliance:[["高中一对一",131,71,"54.20%"],["顾问",26,20,"76.92%"],["学管",12,11,"91.67%"],["市场",5,4,"80.00%"],["社群",4,4,"100.00%"],["新媒体",1,1,"100.00%"]],notes:["高中一对一贡献部门收入 53.1%，人数是高中班级的 4.4 倍。","人工成本占收比 70.41%，剔除社保影响后 67.78%；成本增速 +15.6% 低于收入 +16.1%，人效较同期基本持平（+0.4%）。","课时课酬 610.97 万，占收比 34.95%；T1 教师代课量占比 60.78% → 63.57%。","一对一教师 131 人中 71 人达标，达标率 54.20%；薪酬均值 8,582 元，同比 −2.0%，属结构性现象。"]}
+};
+function renderDept(key){
+  const d=departments[key]; const total=d.course+d.hr;
+  $("#deptContent").setAttribute("aria-labelledby",`tab-${key}`);
+  $("#deptContent").innerHTML=`
+    <div class="dept-hero"><div class="dept-title"><div class="kicker">${d.en}</div><h3>${d.name}</h3><p>${d.lead}</p></div><div class="dept-stat"><span>收入</span><strong>${d.revenue}</strong><small>半财年累计</small></div><div class="dept-stat"><span>人工成本占收比</span><strong>${d.cost}</strong><small>剔除后 ${d.adjustedCost}</small></div><div class="dept-stat"><span>人效</span><strong>${d.efficiency}</strong><small>收入 ÷ 人工成本</small></div></div>
+    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">教师产能 · 按学科对照</div><div class="card-note">加权 ${d.teacherCapacity} · 同比 ${d.teacherYoY} · ${d.teachers}</div></div><span class="tag">元/人</span></div><div class="legend"><span><i class="swatch"></i>本期</span><span><i class="swatch pale"></i>同期</span></div><div id="deptSubjectChart" class="grouped bar-rows"></div>${d.subjects.length===1?'<div class="callout">高中一对一仅有一个汇总学科口径；高中班级与高中一对一教师合计口径见原始 PPT 第 31 页。</div>':''}</div>
+    <div class="card flat"><div class="card-head"><div><div class="card-title">人力成本结构</div><div class="card-note">成本增速 ${d.costGrowth} · 剔除后 ${d.adjustedGrowth} · 编制增速 ${d.headcountGrowth}</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">课酬合计</div><div class="value">${fmt(d.course,2)} 万</div><div class="foot">占部门收入 ${(d.course/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div><div class="mini-kpi"><div class="label">人力费合计</div><div class="value">${fmt(d.hr,2)} 万</div><div class="foot">占部门收入 ${(d.hr/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div></div><div class="split-bar" style="margin-top:16px"><span class="course" style="width:${d.course/total*100}%">课酬 ${(d.course/total*100).toFixed(1)}%</span><span class="hr" style="width:${d.hr/total*100}%">人力费 ${(d.hr/total*100).toFixed(1)}%</span></div><div class="callout"><strong>诊断：</strong>${d.notes[0]}</div></div></div>
+    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">薪酬达标 · 教师 / 员工</div><div class="card-note">不含管理者 · 按群体汇总</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${d.complianceScope||d.name+"教师群体"}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${d.staffCompliance}</div><div class="foot">${d.complianceScope||d.name+"员工群体"}</div></div></div><div class="bar-rows" style="margin-top:18px">${d.compliance.slice(0,Math.min(6,d.compliance.length)).map(([name,num,met,rate])=>`<div class="bar-row"><div class="bar-label">${name}</div><div class="bar-track"><div class="bar-fill" style="width:${parseFloat(rate)}%"><span class="bar-value">${rate} · ${met}/${num}</span></div></div></div>`).join("")}</div></div><div class="card flat"><div class="card-head"><div><div class="card-title">部门结论</div><div class="card-note">基于 PPT 明细的管理诊断</div></div></div><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13px">${d.notes.map(n=>`<li style="margin:9px 0">${n}</li>`).join("")}</ul></div></div>`;
+  groupedBars($("#deptSubjectChart"),d.subjects.map(([name,prior,current])=>({name,current,prior})),[{key:"current"},{key:"prior",cls:"pale"}],Math.max(...d.subjects.map(s=>Math.max(s[1],s[2])))*1.12);
+}
+
+function initDrawer(){
+  const open=()=>{$("#drawer").classList.add("open");$("#backdrop").classList.add("open");$("#drawer").setAttribute("aria-hidden","false");$("#menuBtn").setAttribute("aria-expanded","true");$("#closeBtn").focus();};
+  const close=()=>{$("#drawer").classList.remove("open");$("#backdrop").classList.remove("open");$("#drawer").setAttribute("aria-hidden","true");$("#menuBtn").setAttribute("aria-expanded","false");$("#menuBtn").focus();};
+  $("#menuBtn").addEventListener("click",open);$("#closeBtn").addEventListener("click",close);$("#backdrop").addEventListener("click",close);
+  $$("#drawer a").forEach(a=>a.addEventListener("click",close));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#drawer").classList.contains("open"))close();});
+}
+function initScrollSpy(){
+  const links=$$(".drawer a.sub");const sections=links.map(a=>$(a.getAttribute("href"))).filter(Boolean);
+  const update=()=>{const y=window.scrollY+130;let current=null;sections.forEach(s=>{if(s.offsetTop<=y)current=s.id});links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")===`#${current}`));const h=document.documentElement.scrollHeight-window.innerHeight;$("#progress").style.width=`${h>0?window.scrollY/h*100:0}%`;};
+  window.addEventListener("scroll",update,{passive:true});window.addEventListener("resize",update);update();
+}
+function toast(msg){$("#toast").textContent=msg;$("#toast").classList.add("show");setTimeout(()=>$("#toast").classList.remove("show"),2200);}
+function initActions(){
+  $("#printBtn").addEventListener("click",()=>window.print());
+  $("#copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(location.href);toast("汇报链接已复制");}catch(e){toast("复制失败，请从浏览器地址栏复制链接");}});
+  $$("[data-period]").forEach(b=>b.addEventListener("click",()=>{$$("[data-period]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",x===b?"true":"false");});renderCapacity(b.dataset.period);}));
+  $$("[data-filter]").forEach(b=>b.addEventListener("click",()=>{$$("[data-filter]").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",x===b?"true":"false");});costFilter=b.dataset.filter;renderCost();}));
+  $$("#costTable th[data-sort]").forEach(th=>th.addEventListener("click",()=>{const key=th.dataset.sort;if(costSort===key)costDir=costDir==="asc"?"desc":"asc";else{costSort=key;costDir=key==="type"?"asc":"desc";}renderCost();}));
+  $$(".tab").forEach(tab=>tab.addEventListener("click",()=>{$$(".tab").forEach(t=>{const active=t===tab;t.classList.toggle("active",active);t.setAttribute("aria-selected",active?"true":"false");});renderDept(tab.dataset.dept);}));
+  $$(".tab").forEach((tab,i,arr)=>tab.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=arr[(i+(e.key==="ArrowRight"?1:-1)+arr.length)%arr.length];next.focus();next.click();}}));
+}
+renderFlow();renderTurnover();renderAge();renderTenure();renderCategory();renderCapacity();renderDeptCapacity();renderTypeCapacity();renderEfficiency();renderCostLine();renderSalary();renderCost();renderDept("suyang");initDrawer();initScrollSpy();initActions();
+</script>
+</body>
+</html>
