@@ -107,7 +107,7 @@ details{margin-top:14px;border:1px solid var(--line);border-radius:10px;backgrou
     <div class="drawer-group"><a href="#people"><span>02</span>人员结构</a><a class="sub" href="#people-flow">人员异动</a><a class="sub" href="#people-turnover">离职率对标</a><a class="sub" href="#people-profile">年龄 · 司龄 · 分类</a><a class="sub" href="#people-ratio">核心比率</a></div>
     <div class="drawer-group"><a href="#productivity"><span>03</span>产能与人效</a><a class="sub" href="#prod-capacity">产能对标</a><a class="sub" href="#prod-dept">部门产能</a><a class="sub" href="#prod-type">人员类别产能</a><a class="sub" href="#prod-efficiency">人效与成本剪刀差</a></div>
     <div class="drawer-group"><a href="#cost"><span>04</span>人力成本</a><a class="sub" href="#cost-overview">成本总览</a><a class="sub" href="#cost-detail">13 项成本明细</a><a class="sub" href="#cost-salary">薪酬达标</a></div>
-    <div class="drawer-group"><a href="#departments"><span>05</span>分部门深度分析</a><a class="sub" href="#dept-panel">部门切换诊断</a></div>
+    <div class="drawer-group"><a href="#departments"><span>05</span>分部门深度分析</a><a class="sub" href="#cost-departments">三部门成本明细</a><a class="sub" href="#dept-panel">部门切换诊断</a></div>
   </nav>
 </aside>
 
@@ -143,7 +143,7 @@ details{margin-top:14px;border:1px solid var(--line);border-radius:10px;backgrou
       <div class="section-head"><div><h3>人员异动：各部门均为净增</h3><p class="section-sub">本期异动 117 人次；入职/调入 77 人、离职/调出 40 人，净增 37 人。</p></div><span class="tag">单位：人</span></div>
       <div class="grid-2">
         <div class="card"><div class="card-head"><div><div class="card-title">各部门人员流动</div><div class="card-note">深绿：入职/调入 · 浅绿：离职/调出</div></div></div><div class="legend"><span><i class="swatch"></i>入职/调入</span><span><i class="swatch pale"></i>离职/调出</span></div><div id="flowChart" class="grouped bar-rows"></div></div>
-        <div class="card flat"><div class="card-head"><div><div class="card-title">流动结构</div><div class="card-note">按人员类型汇总</div></div></div><div class="kpi-grid" style="grid-template-columns:repeat(3,1fr)"><div class="mini-kpi"><div class="label">教师入职/调入</div><div class="value">23</div><div class="foot">教师离职/调出 14</div></div><div class="mini-kpi"><div class="label">运营员工入职/调入</div><div class="value">40</div><div class="foot">运营员工离职/调出 21</div></div><div class="mini-kpi"><div class="label">职能员工入职/调入</div><div class="value">11</div><div class="foot">职能员工离职/调出 3</div></div></div><div class="callout">智慧学习部入职/调入 23 人为各部门最多；运营类是人员净增的主要来源。整体没有净减部门。</div></div>
+        <div class="card flat"><div class="card-head"><div><div class="card-title">流动结构</div><div class="card-note">按人员类型汇总</div></div></div><div class="kpi-grid" style="grid-template-columns:repeat(3,1fr)"><div class="mini-kpi"><div class="label">教师/教学管理者入职/调入</div><div class="value">23</div><div class="foot">教师/教学管理者离职/调出 14</div></div><div class="mini-kpi"><div class="label">运营/运营管理者入职/调入</div><div class="value">41</div><div class="foot">运营/运营管理者离职/调出 21</div></div><div class="mini-kpi"><div class="label">职能入职/调入</div><div class="value">13</div><div class="foot">职能离职/调出 5</div></div></div><div class="callout">智慧学习部入职/调入 23 人为各部门最多；运营类是人员净增的主要来源。整体没有净减部门。</div></div>
       </div>
       <details><summary>查看人员异动数据表</summary><div class="table-wrap"><table><caption class="sr-only">各部门人员异动数据</caption><thead><tr><th>部门</th><th>入职/调入</th><th>离职/调出</th><th>净增</th></tr></thead><tbody><tr><td>素养智学部</td><td>18</td><td>11</td><td>+7</td></tr><tr><td>智慧学习部</td><td>23</td><td>12</td><td>+11</td></tr><tr><td>高中班级</td><td>6</td><td>1</td><td>+5</td></tr><tr><td>高中一对一</td><td>17</td><td>11</td><td>+6</td></tr><tr><td>职能</td><td>13</td><td>5</td><td>+8</td></tr></tbody></table></div></details>
     </div>
@@ -208,7 +208,7 @@ details{margin-top:14px;border:1px solid var(--line);border-radius:10px;backgrou
 
     <div class="section" id="cost-detail">
       <div class="section-head"><div><h3>成本明细：五险一金是最大异动项</h3><p class="section-sub">13 个科目中 10 项同比增长；整体成本同比 +14.97%。</p></div><span class="tag">可筛选 · 可排序</span></div>
-      <div class="card"><div class="controls"><div class="seg" role="group" aria-label="费用类型筛选"><button type="button" class="active" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="课酬" aria-pressed="false">课酬</button><button type="button" data-filter="人力费" aria-pressed="false">人力费</button></div><span class="muted" id="costCount" style="font-size:12px;align-self:center"></span></div><div class="table-wrap"><table id="costTable"><caption class="sr-only">人力成本13项明细，金额单位万元</caption><thead><tr><th data-sort="type">一级分类</th><th>二级分类</th><th data-sort="budget">预算 ↕</th><th data-sort="actual">实际费用 ↕</th><th data-sort="prior">同期费用</th><th data-sort="payout">发放比例</th><th data-sort="share">占收比</th><th data-sort="yoy">同比</th><th data-sort="adjusted">同比（剔除影响）</th></tr></thead><tbody id="costBody"></tbody></table></div><div class="notes"><strong>口径：</strong>金额单位为万元，占收比以收入 14,319.5 万为分母；“同比（剔除影响）”为剔除社保基数调整及残保金影响后的增速。五险一金合计 873 万、同比 +48.73%，含社保基数补缴 141 万、残保金 71 万（同期 48 万）、基数调整费用 84 万。补助超发部分包括赔偿金、补计提、项目调整及小学绩效补助，均已包含在实际费用中。分项金额四舍五入后，其合计与总额可能存在 0.01 万尾差。</div></div>
+      <div class="card"><div class="controls"><div class="seg" role="group" aria-label="费用类型筛选"><button type="button" class="active" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="课酬" aria-pressed="false">课酬</button><button type="button" data-filter="人力费" aria-pressed="false">人力费</button></div><span class="muted" id="costCount" style="font-size:12px;align-self:center"></span></div><div class="table-wrap"><table id="costTable"><caption class="sr-only">人力成本13项明细，金额单位万元</caption><thead><tr><th data-sort="type">一级分类</th><th>二级分类</th><th data-sort="budget">预算 ↕</th><th data-sort="actual">实际费用 ↕</th><th data-sort="prior">同期费用</th><th data-sort="payout">发放比例</th><th data-sort="share">占收比</th><th data-sort="yoy">同比</th><th data-sort="adjusted">同比（剔除影响）</th></tr></thead><tbody id="costBody"></tbody></table></div><div class="notes"><strong>口径：</strong>金额单位为万元，占收比以收入 14,319.5 万为分母；“同比（剔除影响）”为剔除社保基数调整及残保金影响后的增速。五险一金合计 873 万、同比 +48.73%，含社保基数补缴 141 万、残保金 71 万（同期 48 万）、基数调整费用 84 万。补助超发部分包括赔偿金、补计提、项目调整及小学绩效补助，均已包含在实际费用中。</div></div>
     </div>
 
     <div class="section" id="cost-salary">
@@ -219,13 +219,18 @@ details{margin-top:14px;border:1px solid var(--line);border-radius:10px;backgrou
 
   <section class="chapter" id="departments">
     <div class="chapter-head"><div class="chapter-no">05</div><div><div class="chapter-kicker">Department deep dive</div><h2>分部门深度分析</h2><p class="chapter-desc">素养智学、智慧学习、高中班级、高中一对一：教师产能、人力成本与薪酬达标横向诊断。</p></div></div>
+    <div class="section" id="cost-departments">
+      <div class="section-head"><div><h3>三部门成本明细</h3><p class="section-sub"></p></div><span class="tag">单位：万元</span></div>
+      <div class="tabs" role="tablist" aria-label="部门成本明细切换"><button class="tab active" id="cost-tab-suyang" type="button" role="tab" aria-selected="true" aria-controls="deptCostContent" data-cost-dept="suyang">素养智学</button><button class="tab" id="cost-tab-zhihui" type="button" role="tab" aria-selected="false" aria-controls="deptCostContent" data-cost-dept="zhihui">智慧学习</button><button class="tab" id="cost-tab-gaozhong" type="button" role="tab" aria-selected="false" aria-controls="deptCostContent" data-cost-dept="gaozhong">高中部（班级 / 一对一）</button></div>
+      <div id="deptCostContent" role="tabpanel" aria-labelledby="cost-tab-suyang"></div>
+    </div>
     <div class="section" id="dept-panel">
       <div class="tabs" role="tablist" aria-label="部门切换"><button class="tab active" id="tab-suyang" type="button" role="tab" aria-selected="true" aria-controls="deptContent" data-dept="suyang">素养智学</button><button class="tab" id="tab-zhihui" type="button" role="tab" aria-selected="false" aria-controls="deptContent" data-dept="zhihui">智慧学习</button><button class="tab" id="tab-gaozhong-class" type="button" role="tab" aria-selected="false" aria-controls="deptContent" data-dept="gaozhongClass">高中班级</button><button class="tab" id="tab-gaozhong-1v1" type="button" role="tab" aria-selected="false" aria-controls="deptContent" data-dept="gaozhong1v1">高中一对一</button></div>
       <div id="deptContent" role="tabpanel" aria-labelledby="tab-suyang"></div>
     </div>
   </section>
 
-  <footer class="footer"><span>数据来源：《FY27-11月-半财年数据-已更新-1222.pptx》｜长春学校人力资源部</span><span>统计口径：FY27 财年 6（11）月半财年累计｜汇报日期：2026-12-30</span></footer>
+  <footer class="footer"><span>数据来源：长春学校人力资源部</span><span>统计口径：FY27 财年 6（11）月半财年累计｜汇报日期：2026-12-30</span></footer>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -307,7 +312,7 @@ function renderEfficiency(){ benchmark($("#efficiencyChart"),efficiencyData.map(
 function renderCostLine(){ groupedBars($("#costLineChart"),[{name:"课酬",current:4452.65,prior:3817.03},{name:"人力资源费",current:3006.90,prior:2671.44}],[{key:"current"},{key:"prior",cls:"pale"}],5000); }
 function renderSalary(){
   const data=[{name:"素养智学部",value:88.89},{name:"智慧学习部",value:53.85},{name:"高中班级",value:100},{name:"合计整体",value:72,highlight:true}];
-  $("#salaryChart").innerHTML=data.map(d=>`<div class="bar-row ${d.highlight?"highlight":""}"><div class="bar-label">${d.name}</div><div class="bar-track"><div class="bar-fill" style="width:${d.value}%"><span class="bar-value">${d.value.toFixed(2)}%</span></div></div></div>`).join("")+`<div class="notes">未达标率分别为 11.11%、46.15%、0.00%、28.00%；达标与未达标人数比例见原始 PPT 第 19 页。</div>`;
+  $("#salaryChart").innerHTML=data.map(d=>`<div class="bar-row ${d.highlight?"highlight":""}"><div class="bar-label">${d.name}</div><div class="bar-track"><div class="bar-fill" style="width:${d.value}%"><span class="bar-value">${d.value.toFixed(2)}%</span></div></div></div>`).join("")+`<div class="notes">未达标率分别为 11.11%、46.15%、0.00%、28.00%。</div>`;
 }
 let costFilter="all", costSort="actual", costDir="desc";
 function renderCost(){
@@ -317,20 +322,104 @@ function renderCost(){
   $("#costCount").textContent=`显示 ${rows.length} 项 · 合计行固定展示`;
 }
 
+const departmentCosts={
+  suyang:{name:"素养智学",revenue:"7,753.0 万",course:2310.96,courseShare:"29.81%",hr:966.70,hrShare:"12.47%",totalShare:"42.28%",adjustedShare:"40.97%",costGrowth:"13.1%",adjustedGrowth:"9.6%",headcountGrowth:"13.7%",rows:[
+    {type:"课酬",name:"底薪",actual:301.20,share:3.89,payout:81,prior:249.15,yoy:20.89,adjusted:20.89},
+    {type:"课酬",name:"课时课酬",actual:1730.08,share:22.32,payout:86,prior:1534.12,yoy:12.77,adjusted:12.77},
+    {type:"课酬",name:"五险一金",actual:217.40,share:2.80,payout:89,prior:127.77,yoy:70.15,adjusted:9.20},
+    {type:"课酬",name:"课酬补助",actual:61.35,share:0.79,payout:73,prior:63.49,yoy:-3.36,adjusted:-3.36},
+    {type:"课酬",name:"保底/其他",actual:0.92,share:0.01,payout:9,prior:5.05,yoy:-81.75,adjusted:-81.75},
+    {type:"人力费",name:"底薪",actual:314.95,share:4.06,payout:90,prior:270.74,yoy:16.33,adjusted:16.33},
+    {type:"人力费",name:"五险一金",actual:104.67,share:1.35,payout:86,prior:78.45,yoy:33.41,adjusted:3.42},
+    {type:"人力费",name:"月绩效",actual:119.08,share:1.54,payout:77,prior:115.83,yoy:2.81,adjusted:2.81},
+    {type:"人力费",name:"月奖金",actual:60.39,share:0.78,payout:58,prior:80.30,yoy:-24.80,adjusted:-24.80},
+    {type:"人力费",name:"补助",actual:7.95,share:0.10,payout:187,prior:11.44,yoy:-30.55,adjusted:-30.55},
+    {type:"人力费",name:"奖金包",actual:149.94,share:1.93,payout:85,prior:151.85,yoy:-1.26,adjusted:-1.26},
+    {type:"人力费",name:"福利性费用",actual:58.70,share:0.76,payout:79,prior:99.67,yoy:-41.11,adjusted:-41.11},
+    {type:"人力费",name:"劳务费",actual:151.03,share:1.95,payout:78,prior:109.44,yoy:38.00,adjusted:38.00}
+  ]},
+  zhihui:{name:"智慧学习",revenue:"3,276.2 万",course:898.76,courseShare:"27.43%",hr:495.08,hrShare:"15.11%",totalShare:"42.54%",adjustedShare:"41.40%",costGrowth:"16.2%",adjustedGrowth:"13.1%",headcountGrowth:"15.4%",rows:[
+    {type:"课酬",name:"底薪",actual:101.12,share:3.09,payout:91,prior:87.92,yoy:15.01,adjusted:15.01},
+    {type:"课酬",name:"课时课酬",actual:695.62,share:21.23,payout:90,prior:568.40,yoy:22.38,adjusted:22.38},
+    {type:"课酬",name:"五险一金",actual:63.30,share:1.93,payout:88,prior:38.06,yoy:66.32,adjusted:17.75},
+    {type:"课酬",name:"课酬补助",actual:38.72,share:1.18,payout:71,prior:59.03,yoy:-34.41,adjusted:-34.41},
+    {type:"人力费",name:"底薪",actual:172.60,share:5.27,payout:83,prior:152.12,yoy:13.46,adjusted:13.46},
+    {type:"人力费",name:"五险一金",actual:65.42,share:2.00,payout:90,prior:42.94,yoy:52.35,adjusted:8.30},
+    {type:"人力费",name:"月绩效",actual:56.44,share:1.72,payout:67,prior:58.73,yoy:-3.90,adjusted:-3.90},
+    {type:"人力费",name:"月奖金",actual:47.02,share:1.44,payout:74,prior:41.06,yoy:14.52,adjusted:14.52},
+    {type:"人力费",name:"补助",actual:5.14,share:0.16,payout:102,prior:7.12,yoy:-27.79,adjusted:-27.79},
+    {type:"人力费",name:"奖金包",actual:84.25,share:2.57,payout:98,prior:69.10,yoy:21.92,adjusted:21.92},
+    {type:"人力费",name:"福利性费用",actual:23.61,share:0.72,payout:94,prior:42.32,yoy:-44.20,adjusted:-44.20},
+    {type:"人力费",name:"劳务费",actual:40.59,share:1.24,payout:82,prior:32.65,yoy:24.31,adjusted:24.31}
+  ]},
+  gaozhong:{name:"高中部",subs:[
+    {name:"高中班级",revenue:"1,542.0 万",course:459.23,courseShare:"29.78%",hr:295.19,hrShare:"19.14%",totalShare:"48.93%",adjustedShare:"47.89%",costGrowth:"7.2%",adjustedGrowth:"5.0%",headcountGrowth:"19.0%",rows:[
+      {type:"课酬",name:"底薪",actual:5.78,share:0.38,payout:99.97,prior:-1.13,yoy:null,adjusted:null},
+      {type:"课酬",name:"课时课酬",actual:421.03,share:27.30,payout:94.73,prior:407.07,yoy:3.43,adjusted:3.43},
+      {type:"课酬",name:"五险一金",actual:29.55,share:1.92,payout:81.94,prior:15.36,yoy:92.46,adjusted:7.71},
+      {type:"课酬",name:"课酬补助",actual:2.56,share:0.17,payout:16.06,prior:1.50,yoy:70.32,adjusted:70.32},
+      {type:"课酬",name:"保底/其他",actual:0.30,share:0.02,payout:16.69,prior:0.91,yoy:-66.85,adjusted:-66.85},
+      {type:"人力费",name:"底薪",actual:109.92,share:7.13,payout:86.82,prior:105.90,yoy:3.80,adjusted:3.80},
+      {type:"人力费",name:"月绩效",actual:39.42,share:2.56,payout:87.44,prior:32.18,yoy:22.49,adjusted:22.49},
+      {type:"人力费",name:"月奖金",actual:23.61,share:1.53,payout:63.67,prior:17.31,yoy:36.39,adjusted:36.39},
+      {type:"人力费",name:"五险一金",actual:35.00,share:2.27,payout:71.50,prior:31.19,yoy:12.22,adjusted:2.94},
+      {type:"人力费",name:"补助",actual:7.70,share:0.50,payout:90.14,prior:5.19,yoy:48.22,adjusted:48.22},
+      {type:"人力费",name:"奖金包",actual:29.20,share:1.89,payout:73.28,prior:35.43,yoy:-17.59,adjusted:-17.59},
+      {type:"人力费",name:"福利性费用",actual:14.74,share:0.96,payout:80.95,prior:17.71,yoy:-16.77,adjusted:-16.77},
+      {type:"人力费",name:"劳务费",actual:35.60,share:2.31,payout:100.08,prior:34.84,yoy:2.18,adjusted:2.18}
+    ]},
+    {name:"高中一对一",revenue:"1,748.4 万",course:783.70,courseShare:"44.82%",hr:447.34,hrShare:"25.59%",totalShare:"70.41%",adjustedShare:"67.78%",costGrowth:"20.1%",adjustedGrowth:"15.6%",headcountGrowth:"12.0%",rows:[
+      {type:"课酬",name:"底薪",actual:10.08,share:0.58,payout:91.63,prior:1.09,yoy:null,adjusted:null},
+      {type:"课酬",name:"课时课酬",actual:610.97,share:34.95,payout:80.83,prior:533.86,yoy:14.44,adjusted:14.44},
+      {type:"课酬",name:"五险一金",actual:130.12,share:7.44,payout:87.73,prior:93.65,yoy:38.93,adjusted:6.06},
+      {type:"课酬",name:"课酬补助",actual:23.75,share:1.36,payout:84.41,prior:23.90,yoy:-0.64,adjusted:-0.64},
+      {type:"课酬",name:"保底/其他",actual:8.78,share:0.50,payout:107.09,prior:7.81,yoy:12.43,adjusted:12.43},
+      {type:"人力费",name:"底薪",actual:148.31,share:8.48,payout:90.32,prior:116.63,yoy:27.17,adjusted:27.17},
+      {type:"人力费",name:"五险一金",actual:57.70,share:3.30,payout:91.41,prior:40.02,yoy:44.19,adjusted:6.23},
+      {type:"人力费",name:"月绩效",actual:29.23,share:1.67,payout:63.26,prior:24.66,yoy:18.51,adjusted:18.51},
+      {type:"人力费",name:"月奖金",actual:92.76,share:5.31,payout:91.88,prior:79.65,yoy:16.45,adjusted:16.45},
+      {type:"人力费",name:"补助",actual:3.29,share:0.19,payout:62.84,prior:3.87,yoy:-15.02,adjusted:-15.02},
+      {type:"人力费",name:"奖金包",actual:57.27,share:3.28,payout:76.97,prior:42.42,yoy:35.01,adjusted:35.01},
+      {type:"人力费",name:"福利性费用",actual:30.75,share:1.76,payout:62.92,prior:44.92,yoy:-31.55,adjusted:-31.55},
+      {type:"人力费",name:"劳务费",actual:28.04,share:1.60,payout:82.39,prior:12.59,yoy:122.69,adjusted:122.69}
+    ]}
+  ]}
+};
+function renderDepartmentCostRows(rows){
+  const trend=(v)=>v===null?'—':`<span class="${v<0?"neg":"pos"}">${v<0?"▼":"▲"} ${Math.abs(v).toFixed(2)}%</span>`;
+  return `<div class="table-wrap"><table><caption class="sr-only">部门人力成本明细，金额单位万元</caption><thead><tr><th>一级分类</th><th>费用类型</th><th>实际费用</th><th>占收比</th><th>发放率</th><th>同期费用</th><th>同比</th><th>同比（剔除影响）</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r.type}</td><td>${r.name}</td><td><strong>${fmt(r.actual,2)}</strong></td><td>${fmt(r.share,2)}%</td><td>${fmt(r.payout,2)}%</td><td>${fmt(r.prior,2)}</td><td>${trend(r.yoy)}</td><td>${trend(r.adjusted)}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function renderDepartmentCostBlock(d,sub=false){
+  return `<div class="card" style="margin-top:${sub?"18px":"0"}"><div class="card-head"><div><div class="card-title">${d.name} · 成本明细</div><div class="card-note">收入 ${d.revenue} · 成本增速 ${d.costGrowth} · 剔除后 ${d.adjustedGrowth} · 编制增速 ${d.headcountGrowth}</div></div><span class="tag">${d.rows.length} 项</span></div><div class="kpi-grid"><div class="mini-kpi"><div class="label">课酬合计</div><div class="value">${fmt(d.course,2)} 万</div><div class="foot">占收比 ${d.courseShare}</div></div><div class="mini-kpi"><div class="label">人力费合计</div><div class="value">${fmt(d.hr,2)} 万</div><div class="foot">占收比 ${d.hrShare}</div></div><div class="mini-kpi"><div class="label">总成本占收比</div><div class="value">${d.totalShare}</div><div class="foot">剔除后 ${d.adjustedShare}</div></div><div class="mini-kpi"><div class="label">成本增速</div><div class="value">${d.costGrowth}</div><div class="foot">剔除后 ${d.adjustedGrowth}</div></div></div><div style="margin-top:18px">${renderDepartmentCostRows(d.rows)}</div><div class="notes">金额单位为万元；“同比（剔除影响）”为剔除社保基数调整影响后的增速。</div></div>`;
+}
+function renderDepartmentCost(key){
+  const d=departmentCosts[key];
+  $("#deptCostContent").setAttribute("aria-labelledby",`cost-tab-${key}`);
+  $("#deptCostContent").innerHTML=key==="gaozhong"?d.subs.map((s,i)=>renderDepartmentCostBlock(s,i>0)).join(""):renderDepartmentCostBlock(d);
+}
+function initDepartmentCostTabs(){
+  $$("[data-cost-dept]").forEach(tab=>tab.addEventListener("click",()=>{$$("[data-cost-dept]").forEach(t=>{const active=t===tab;t.classList.toggle("active",active);t.setAttribute("aria-selected",active?"true":"false");});renderDepartmentCost(tab.dataset.costDept);}));
+  $$("[data-cost-dept]").forEach((tab,i,arr)=>tab.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=arr[(i+(e.key==="ArrowRight"?1:-1)+arr.length)%arr.length];next.focus();next.click();}}));
+  renderDepartmentCost("suyang");
+}
+
 const departments={
-  suyang:{name:"素养智学部",en:"SUYANG",lead:"收入第一支柱，扩编快于增收；教师产能与小学素质薪酬是主要关注点。",revenue:"7,753.0 万",cost:"42.28%",efficiency:"2.37",capacity:"33.12 万",capacityYoY:"−4.7%",teacherCapacity:"48.3 万",teacherYoY:"−10.89%",teachers:"160.40 P",course:2310.96,hr:966.70,adjustedCost:"40.97%",costGrowth:"13.1%",adjustedGrowth:"9.6%",headcountGrowth:"13.7%",subjects:[["小学英语",596719,549380,"86.0%"],["小学语文",550144,329656,"7.5%"],["小学数学",418573,356038,"5.7%"],["小学书法",47764,75560,"0.5%"],["小学科创",67724,61341,"0.3%"]],teacherCompliance:"82.17%",staffCompliance:"85.19%",compliance:[["小低英语",67,55,"82.09%"],["小高英语",55,53,"96.36%"],["小学数学",11,9,"81.82%"],["小学语文",16,10,"62.50%"],["小学素质",8,2,"25.00%"],["顾问",32,25,"78.13%"],["市场",16,15,"93.75%"],["社群",4,4,"100.00%"],["新媒体",2,2,"100.00%"]],notes:["小学英语贡献 86.0% 收入，是绝对支柱；科创与书法合计仅占 0.8%，小样本同比不宜过度解读。","收入 +8.3%、教师加权人数 +21.6%，扩编明显快于增收。","课时课酬 1,730.08 万，占课酬 75%；班均 22.03 → 18.60，同比下降 15.57%。","满班奖方案调整产生课酬差值 85.92 万，对部门成本增速影响 2.99%。"]},
-  zhihui:{name:"智慧学习部",en:"ZHIHUI",lead:"收入增速较高，但编制与成本增速更快；初中语文薪酬达标率是主要短板。",revenue:"3,276.2 万",cost:"42.54%",efficiency:"2.35",capacity:"32.24 万",capacityYoY:"−1.7%",teacherCapacity:"54.6 万",teacherYoY:"−2.80%",teachers:"59.97 P",course:898.76,hr:495.08,adjustedCost:"41.40%",costGrowth:"16.2%",adjustedGrowth:"13.1%",headcountGrowth:"15.4%",subjects:[["初中物理",419350,980625,"18.4%"],["初中英语",703975,542102,"49.1%"],["初中数学",448868,437887,"16.7%"],["初中语文",435351,443462,"15.8%"]],teacherCompliance:"79.66%",staffCompliance:"84.85%",compliance:[["初中英语",31,26,"83.87%"],["初中数学",11,10,"90.91%"],["初中语文",10,5,"50.00%"],["初中物理",7,6,"85.71%"],["顾问",22,20,"90.91%"],["市场",7,5,"71.43%"],["社群",3,3,"100.00%"],["新媒体",1,0,"0.00%"]],notes:["初中物理人均产能 98.1 万元为全部门最高，同期 6 P → 当期 6.2 P，由收入 251.6 → 604.7 万拉动。","初中英语占部门收入 49.1%，教师 24 → 29.7 P，收入 1,689.5 → 1,608.2 万，产能同比下降 23.0%。","收入 +13.6%、加权教师人数 +16.8%，略有错配。","满班奖方案调整产生课酬差值 21.05 万，对成本增速影响 1.76%；班均 19.64 → 18.00。"]},
-  gaozhongClass:{name:"高中班级",en:"GAOZHONG CLASS",lead:"收入平稳但编制快速增长，教师产能降幅最大；课时课酬与班均下降需重点关注。",revenue:"1,542.0 万",cost:"48.93%",efficiency:"2.04",capacity:"30.20 万",capacityYoY:"−13.8%",teacherCapacity:"54.1 万",teacherYoY:"−27.2%",teachers:"28.50 P",course:459.23,hr:295.19,adjustedCost:"47.89%",costGrowth:"7.2%",adjustedGrowth:"5.0%",headcountGrowth:"19.0%",subjects:[["高中英语",787243,770321,"—"],["高中数学",700837,450943,"—"],["高中语文",494573,434452,"—"],["高中物理",2210173,590693,"—"],["高中化学",460236,376943,"—"]],teacherCompliance:"59.24%",staffCompliance:"83.33%",complianceScope:"高中部合计（班级 + 一对一）",compliance:[["高中英语",9,6,"66.67%"],["高中数学",6,5,"83.33%"],["高中语文",1,1,"100.00%"],["高中物理",4,4,"100.00%"],["高中化学",5,5,"100.00%"],["高中生物",1,1,"100.00%"],["高中一对一",131,71,"54.20%"],["顾问",26,20,"76.92%"],["学管",12,11,"91.67%"],["市场",5,4,"80.00%"],["社群",4,4,"100.00%"],["新媒体",1,1,"100.00%"]],notes:["收入 +2.5%、加权编制 +19.0%，教师人数 20.25 P → 28.5 P，人均产能 742,794 → 541,046 元。","课时课酬 421.03 万，占部门收入 27.30%；班均 20.60 → 17.94，同比下降 12.9%。","薪酬达标口径中，高中班级 6 个科目有 4 个 100% 满标；高中英语 9 人中 6 人达标。","高中生物为当期新增学科（1 P · 22.2 万），同期无教师，同比不可比。"]},
-  gaozhong1v1:{name:"高中一对一",en:"GAOZHONG 1-TO-1",lead:"收入占比 53.1%，成本占收比最高；剔除社保影响后人效与同期基本持平。",revenue:"1,748.4 万",cost:"70.41%",efficiency:"1.42",capacity:"10.54 万",capacityYoY:"+3.7%",teacherCapacity:"13.8 万",teacherYoY:"+3.6%",teachers:"126.20 P",course:783.70,hr:447.34,adjustedCost:"67.78%",costGrowth:"20.1%",adjustedGrowth:"15.6%",headcountGrowth:"12.0%",subjects:[["高中一对一",133662,138485,"53.1%"]],teacherCompliance:"59.24%",staffCompliance:"83.33%",complianceScope:"高中部合计（班级 + 一对一）",compliance:[["高中一对一",131,71,"54.20%"],["顾问",26,20,"76.92%"],["学管",12,11,"91.67%"],["市场",5,4,"80.00%"],["社群",4,4,"100.00%"],["新媒体",1,1,"100.00%"]],notes:["高中一对一贡献部门收入 53.1%，人数是高中班级的 4.4 倍。","人工成本占收比 70.41%，剔除社保影响后 67.78%；成本增速 +15.6% 低于收入 +16.1%，人效较同期基本持平（+0.4%）。","课时课酬 610.97 万，占收比 34.95%；T1 教师代课量占比 60.78% → 63.57%。","一对一教师 131 人中 71 人达标，达标率 54.20%；薪酬均值 8,582 元，同比 −2.0%，属结构性现象。"]}
+  suyang:{name:"素养智学部",en:"SUYANG",lead:"收入第一支柱，扩编快于增收；教师产能与小学素质薪酬是主要关注点。",revenue:"7,753.0 万",cost:"42.28%",efficiency:"2.37",capacity:"33.12 万",capacityYoY:"−4.7%",teacherCapacity:"48.3 万",teacherYoY:"−10.89%",teachers:"160.40 P",course:2310.96,hr:966.70,adjustedCost:"40.97%",costGrowth:"13.1%",adjustedGrowth:"9.6%",headcountGrowth:"13.7%",subjects:[["小学英语",596719,549380,"86.0%"],["小学语文",550144,329656,"7.5%"],["小学数学",418573,356038,"5.7%"],["小学书法",47764,75560,"0.5%"],["小学科创",67724,61341,"0.3%"]],teacherCompliance:"82.17%",staffCompliance:"85.19%",compliance:[["小低英语",67,55,"82.09%"],["小高英语",55,53,"96.36%"],["小学数学",11,9,"81.82%"],["小学语文",16,10,"62.50%"],["小学素质",8,2,"25.00%"],["顾问",32,25,"78.13%"],["市场",16,15,"93.75%"],["社群",4,4,"100.00%"],["新媒体",2,2,"100.00%"]],notes:["小学英语贡献 86.0% 收入，是绝对支柱；科创与书法合计仅占 0.8%，小样本同比不宜过度解读。","收入 +8.3%、教师加权人数 +21.6%，扩编明显快于增收。","课时课酬 1,730.08 万，占课酬 75%；班均 19.88 → 18.89，同比下降 5.01%。","满班奖方案调整产生课酬差值 54.47 万，对部门成本增速影响 1.88%。"]},
+  zhihui:{name:"智慧学习部",en:"ZHIHUI",lead:"收入增速较高，但编制与成本增速更快；初中语文薪酬达标率是主要短板。",revenue:"3,276.2 万",cost:"42.54%",efficiency:"2.35",capacity:"32.24 万",capacityYoY:"−1.7%",teacherCapacity:"54.6 万",teacherYoY:"−2.80%",teachers:"59.97 P",course:898.76,hr:495.08,adjustedCost:"41.40%",costGrowth:"16.2%",adjustedGrowth:"13.1%",headcountGrowth:"15.4%",subjects:[["初中物理",419350,980625,"18.4%"],["初中英语",703975,542102,"49.1%"],["初中数学",448868,437887,"16.7%"],["初中语文",435351,443462,"15.8%"]],teacherCompliance:"79.66%",staffCompliance:"84.85%",compliance:[["初中英语",31,26,"83.87%"],["初中数学",11,10,"90.91%"],["初中语文",10,5,"50.00%"],["初中物理",7,6,"85.71%"],["顾问",22,20,"90.91%"],["市场",7,5,"71.43%"],["社群",3,3,"100.00%"],["新媒体",1,0,"0.00%"]],notes:["初中物理人均产能 98.1 万元为全部门最高，同期 6 P → 当期 6.2 P，由收入 251.6 → 604.7 万拉动。","初中英语占部门收入 49.1%，教师 24 → 29.7 P，收入 1,689.5 → 1,608.2 万，产能同比下降 23.0%。","收入 +13.6%、加权教师人数 +16.8%，略有错配。","满班奖方案调整产生课酬差值 48.53 万，对成本增速影响 4.05%；班均 19.28 → 17.99，同比下降6.7%。"]},
+  gaozhongClass:{name:"高中班级",en:"GAOZHONG CLASS",lead:"收入平稳但编制快速增长，教师产能降幅最大；课时课酬与班均下降需重点关注。",revenue:"1,542.0 万",cost:"48.93%",efficiency:"2.04",capacity:"30.20 万",capacityYoY:"−13.8%",teacherCapacity:"54.1 万",teacherYoY:"−27.2%",teachers:"28.50 P",course:459.23,hr:295.19,adjustedCost:"47.89%",costGrowth:"7.2%",adjustedGrowth:"5.0%",headcountGrowth:"19.0%",subjects:[["高中英语",787243,770321,"—"],["高中数学",700837,450943,"—"],["高中语文",494573,434452,"—"],["高中物理",2210173,590693,"—"],["高中化学",460236,376943,"—"]],teacherCompliance:"84.62%",teacherMet:22,teacherTotal:26,teacherScope:"高中班级教师群体",staffCompliance:"83.33%",staffNote:"高中部员工合计 40/48 人达标",compliance:[["高中英语",9,6,"66.67%"],["高中数学",6,5,"83.33%"],["高中语文",1,1,"100.00%"],["高中物理",4,4,"100.00%"],["高中化学",5,5,"100.00%"],["高中生物",1,1,"100.00%"],["顾问",26,20,"76.92%"],["学管",12,11,"91.67%"],["市场",5,4,"80.00%"],["社群",4,4,"100.00%"],["新媒体",1,1,"100.00%"]],notes:["收入 +2.5%、加权编制 +19.0%，教师人数 20.25 P → 28.5 P，人均产能 742,794 → 541,046 元。","课时课酬 421.03 万，占部门收入 27.30%；班均 21.07 → 18.13，同比下降 13.96%。","薪酬达标口径中，高中班级 6 个科目有 4 个 100% 满标；高中英语 9 人中 6 人达标。","高中生物为当期新增学科（1 P · 22.2 万），同期无教师，同比不可比。"]},
+  gaozhong1v1:{name:"高中一对一",en:"GAOZHONG 1-TO-1",lead:"收入占比 53.1%，成本占收比最高；剔除社保影响后人效与同期基本持平。",revenue:"1,748.4 万",cost:"70.41%",efficiency:"1.42",capacity:"10.54 万",capacityYoY:"+3.7%",teacherCapacity:"13.8 万",teacherYoY:"+3.6%",teachers:"126.20 P",course:783.70,hr:447.34,adjustedCost:"67.78%",costGrowth:"20.1%",adjustedGrowth:"15.6%",headcountGrowth:"12.0%",subjects:[["高中一对一",133662,138485,"53.1%"]],teacherCompliance:"54.20%",teacherMet:71,teacherTotal:131,teacherScope:"高中一对一教师群体",staffCompliance:"83.33%",staffNote:"高中部员工合计 40/48 人达标",compliance:[["高中一对一",131,71,"54.20%"],["顾问",26,20,"76.92%"],["学管",12,11,"91.67%"],["市场",5,4,"80.00%"],["社群",4,4,"100.00%"],["新媒体",1,1,"100.00%"]],notes:["高中一对一贡献部门收入 53.1%，人数是高中班级的 4.4 倍。","人工成本占收比 70.41%，剔除社保影响后 67.78%；成本增速 +15.6% 低于收入 +16.1%，人效较同期基本持平（+0.4%）。","课时课酬 610.97 万，占收比 34.95%；T1 教师代课量占比 60.78% → 63.57%。","一对一教师 131 人中 71 人达标，达标率 54.20%；薪酬均值 8,582 元，同比 −2.0%，属结构性现象。"]}
 };
 function renderDept(key){
   const d=departments[key]; const total=d.course+d.hr;
+  const teacherFoot=d.teacherScope?`${d.teacherScope} · ${d.teacherMet}/${d.teacherTotal} 人达标`:d.name+"教师群体";
+  const staffValue=d.staffCompliance||"未拆分";
+  const staffFoot=d.staffNote||d.name+"员工群体";
   $("#deptContent").setAttribute("aria-labelledby",`tab-${key}`);
   $("#deptContent").innerHTML=`
     <div class="dept-hero"><div class="dept-title"><div class="kicker">${d.en}</div><h3>${d.name}</h3><p>${d.lead}</p></div><div class="dept-stat"><span>收入</span><strong>${d.revenue}</strong><small>半财年累计</small></div><div class="dept-stat"><span>人工成本占收比</span><strong>${d.cost}</strong><small>剔除后 ${d.adjustedCost}</small></div><div class="dept-stat"><span>人效</span><strong>${d.efficiency}</strong><small>收入 ÷ 人工成本</small></div></div>
-    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">教师产能 · 按学科对照</div><div class="card-note">加权 ${d.teacherCapacity} · 同比 ${d.teacherYoY} · ${d.teachers}</div></div><span class="tag">元/人</span></div><div class="legend"><span><i class="swatch"></i>本期</span><span><i class="swatch pale"></i>同期</span></div><div id="deptSubjectChart" class="grouped bar-rows"></div>${d.subjects.length===1?'<div class="callout">高中一对一仅有一个汇总学科口径；高中班级与高中一对一教师合计口径见原始 PPT 第 31 页。</div>':''}</div>
+    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">教师产能 · 按学科对照</div><div class="card-note">加权 ${d.teacherCapacity} · 同比 ${d.teacherYoY} · ${d.teachers}</div></div><span class="tag">元/人</span></div><div class="legend"><span><i class="swatch"></i>本期</span><span><i class="swatch pale"></i>同期</span></div><div id="deptSubjectChart" class="grouped bar-rows"></div>${d.subjects.length===1?'<div class="callout">高中一对一仅有一个汇总学科口径。</div>':''}</div>
     <div class="card flat"><div class="card-head"><div><div class="card-title">人力成本结构</div><div class="card-note">成本增速 ${d.costGrowth} · 剔除后 ${d.adjustedGrowth} · 编制增速 ${d.headcountGrowth}</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">课酬合计</div><div class="value">${fmt(d.course,2)} 万</div><div class="foot">占部门收入 ${(d.course/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div><div class="mini-kpi"><div class="label">人力费合计</div><div class="value">${fmt(d.hr,2)} 万</div><div class="foot">占部门收入 ${(d.hr/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div></div><div class="split-bar" style="margin-top:16px"><span class="course" style="width:${d.course/total*100}%">课酬 ${(d.course/total*100).toFixed(1)}%</span><span class="hr" style="width:${d.hr/total*100}%">人力费 ${(d.hr/total*100).toFixed(1)}%</span></div><div class="callout"><strong>诊断：</strong>${d.notes[0]}</div></div></div>
-    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">薪酬达标 · 教师 / 员工</div><div class="card-note">不含管理者 · 按群体汇总</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${d.complianceScope||d.name+"教师群体"}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${d.staffCompliance}</div><div class="foot">${d.complianceScope||d.name+"员工群体"}</div></div></div><div class="bar-rows" style="margin-top:18px">${d.compliance.slice(0,Math.min(6,d.compliance.length)).map(([name,num,met,rate])=>`<div class="bar-row"><div class="bar-label">${name}</div><div class="bar-track"><div class="bar-fill" style="width:${parseFloat(rate)}%"><span class="bar-value">${rate} · ${met}/${num}</span></div></div></div>`).join("")}</div></div><div class="card flat"><div class="card-head"><div><div class="card-title">部门结论</div><div class="card-note">基于 PPT 明细的管理诊断</div></div></div><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13px">${d.notes.map(n=>`<li style="margin:9px 0">${n}</li>`).join("")}</ul></div></div>`;
+    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">薪酬达标 · 教师 / 员工</div><div class="card-note">不含管理者 · 达标人数 / 群体人数</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${teacherFoot}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${staffValue}</div><div class="foot">${staffFoot}</div></div></div><div class="bar-rows" style="margin-top:18px">${d.compliance.map(([name,num,met,rate])=>`<div class="bar-row"><div class="bar-label">${name}</div><div class="bar-track"><div class="bar-fill" style="width:${parseFloat(rate)}%"><span class="bar-value">${rate} · ${met}/${num}</span></div></div></div>`).join("")}</div></div><div class="card flat"><div class="card-head"><div><div class="card-title">部门结论</div></div></div><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13px">${d.notes.map(n=>`<li style="margin:9px 0">${n}</li>`).join("")}</ul></div></div>`;
   groupedBars($("#deptSubjectChart"),d.subjects.map(([name,prior,current])=>({name,current,prior})),[{key:"current"},{key:"prior",cls:"pale"}],Math.max(...d.subjects.map(s=>Math.max(s[1],s[2])))*1.12);
 }
 
@@ -356,7 +445,7 @@ function initActions(){
   $$(".tab").forEach(tab=>tab.addEventListener("click",()=>{$$(".tab").forEach(t=>{const active=t===tab;t.classList.toggle("active",active);t.setAttribute("aria-selected",active?"true":"false");});renderDept(tab.dataset.dept);}));
   $$(".tab").forEach((tab,i,arr)=>tab.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=arr[(i+(e.key==="ArrowRight"?1:-1)+arr.length)%arr.length];next.focus();next.click();}}));
 }
-renderFlow();renderTurnover();renderAge();renderTenure();renderCategory();renderCapacity();renderDeptCapacity();renderTypeCapacity();renderEfficiency();renderCostLine();renderSalary();renderCost();renderDept("suyang");initDrawer();initScrollSpy();initActions();
+renderFlow();renderTurnover();renderAge();renderTenure();renderCategory();renderCapacity();renderDeptCapacity();renderTypeCapacity();renderEfficiency();renderCostLine();renderSalary();renderCost();initDepartmentCostTabs();renderDept("suyang");initDrawer();initScrollSpy();initActions();
 </script>
 </body>
 </html>
