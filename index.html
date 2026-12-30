@@ -103,6 +103,10 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .section-sub{font-size:13px;line-height:1.7}
 .tag{padding:5px 11px}
 .grid-2,.grid-3{gap:20px}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-2>.card{min-width:0;width:100%}
+#prod-dept .grid-2,#cost-salary .grid-2{width:100%;max-width:100%}
+#prod-dept .table-wrap,#cost-salary .table-wrap{width:100%;max-width:100%}
 .card{padding:26px;border-radius:20px;box-shadow:0 12px 32px rgba(14,74,56,.06);transition:border-color .2s ease,box-shadow .2s ease}
 .card:hover{border-color:#C9D8CF;box-shadow:0 14px 36px rgba(14,74,56,.08)}
 .card.flat{box-shadow:none}
