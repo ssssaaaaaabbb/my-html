@@ -131,6 +131,12 @@ tbody tr:hover{background:var(--green-pale)}
 .compliance-rows{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;row-gap:16px}
 .salary-level-table table{min-width:760px}
 .salary-level-table td:first-child{font-weight:600}
+.merged-salary-table table{min-width:860px}
+.merged-salary-table td:first-child{font-weight:600}
+.rate-pill{display:inline-block;min-width:66px;text-align:center;padding:3px 8px;border-radius:99px;font-weight:650;font-variant-numeric:tabular-nums}
+.rate-high{background:var(--green-soft);color:var(--green)}
+.rate-mid{background:var(--gold-soft);color:#6F5416}
+.rate-low{background:var(--red-soft);color:var(--red)}
 .standard-note{font-size:13px;padding:12px 14px}
 .notes{font-size:13px;line-height:1.8}
 @media(max-width:960px){.compliance-rows{display:flex}}
@@ -509,8 +515,9 @@ function salaryLevelTrend(v){
   if(v===null||v===undefined) return '<span class="muted">—</span>';
   return `<span class="${v<0?"neg":"pos"}">${v<0?"▼":"▲"} ${Math.abs(v).toFixed(2)}%</span>`;
 }
-function renderSalaryLevelRows(rows){
-  return `<div class="table-wrap salary-level-table"><table><caption class="sr-only">部门平均薪酬、均值同比与最大薪酬，金额单位元每月</caption><thead><tr><th>群体</th><th>科目</th><th>平均薪酬<br>（元/月）</th><th>均值同比</th><th>最大薪酬<br>（元/月）</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="${r.group==="教师"?"salary-group-teacher":"salary-group-staff"}">${r.group}</td><td>${r.name}</td><td><strong>${fmt(r.avg)}</strong></td><td>${salaryLevelTrend(r.yoy)}</td><td>${r.max===null?"—":fmt(r.max)}</td></tr>`).join("")}</tbody></table></div>`;
+function renderMergedSalaryRows(d,rows){
+  const rateMap=new Map(d.compliance.map(([name,num,met,rate])=>[name,rate]));
+  return `<div class="table-wrap merged-salary-table"><table><caption class="sr-only">部门薪酬达标率、平均薪酬、均值同比与最大薪酬，金额单位元每月</caption><thead><tr><th>群体</th><th>科目</th><th>达标率</th><th>平均薪酬<br>（元/月）</th><th>均值同比</th><th>最大薪酬<br>（元/月）</th></tr></thead><tbody>${rows.map(r=>{const rate=rateMap.get(r.name);const value=parseFloat(rate);const cls=Number.isFinite(value)?(value>=80?"rate-high":value>=60?"rate-mid":"rate-low"):"";return `<tr><td class="${r.group==="教师"?"salary-group-teacher":"salary-group-staff"}">${r.group}</td><td>${r.name}</td><td>${rate?`<span class="rate-pill ${cls}">${rate}</span>`:"—"}</td><td><strong>${fmt(r.avg)}</strong></td><td>${salaryLevelTrend(r.yoy)}</td><td>${r.max===null?"—":fmt(r.max)}</td></tr>`}).join("")}</tbody></table></div>`;
 }
 function getDepartmentSalaryLevels(key){
   const staff=salaryLevels.gaozhong.rows.filter(r=>r.group==="员工");
@@ -536,8 +543,7 @@ function renderDept(key){
     <div class="dept-hero"><div class="dept-title"><div class="kicker">${d.en}</div><h3>${d.name}</h3><p>${d.lead}</p></div><div class="dept-stat"><span>收入</span><strong>${d.revenue}</strong><small>半财年累计</small></div><div class="dept-stat"><span>人工成本占收比</span><strong>${d.cost}</strong><small>剔除后 ${d.adjustedCost}</small></div><div class="dept-stat"><span>人效</span><strong>${d.efficiency}</strong><small>收入 ÷ 人工成本</small></div></div>
     <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">教师产能 · 按学科对照</div><div class="card-note">加权 ${d.teacherCapacity} · 同比 ${d.teacherYoY} · ${d.teachers}</div></div><span class="tag">元/人</span></div><div class="legend"><span><i class="swatch"></i>本期</span><span><i class="swatch pale"></i>同期</span></div><div id="deptSubjectChart" class="grouped bar-rows"></div>${d.subjects.length===1?'<div class="callout">高中一对一仅有一个汇总学科口径。</div>':''}</div>
     <div class="card flat"><div class="card-head"><div><div class="card-title">人力成本结构</div><div class="card-note">成本增速 ${d.costGrowth} · 剔除后 ${d.adjustedGrowth} · 编制增速 ${d.headcountGrowth}</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">课酬合计</div><div class="value">${fmt(d.course,2)} 万</div><div class="foot">占部门收入 ${(d.course/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div><div class="mini-kpi"><div class="label">人力费合计</div><div class="value">${fmt(d.hr,2)} 万</div><div class="foot">占部门收入 ${(d.hr/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div></div><div class="split-bar" style="margin-top:16px"><span class="course" style="width:${d.course/total*100}%">课酬 ${(d.course/total*100).toFixed(1)}%</span><span class="hr" style="width:${d.hr/total*100}%">人力费 ${(d.hr/total*100).toFixed(1)}%</span></div><div class="callout"><strong>诊断：</strong>${d.notes[0]}</div></div></div>
-    <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">薪酬达标 · 教师 / 员工</div><div class="card-note">不含管理者 · 达标人数 / 群体人数</div></div></div><div class="standard-note"><b>达标标准</b><span>${salary.standard}</span></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${teacherFoot}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${staffValue}</div><div class="foot">${staffFoot}</div></div></div><div class="bar-rows compliance-rows" style="margin-top:18px">${d.compliance.map(([name,num,met,rate])=>`<div class="bar-row"><div class="bar-label">${name}</div><div class="bar-track"><div class="bar-fill" style="width:${parseFloat(rate)}%"><span class="bar-value">${rate} · ${met}/${num}</span></div></div></div>`).join("")}</div></div>
-    <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">薪酬水平 · 平均薪酬 / 同比 / 最大值</div><div class="card-note">按科目展示 · 金额单位：元/月</div></div><span class="tag">${salary.rows.length} 项</span></div>${renderSalaryLevelRows(salary.rows)}</div>
+    <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">薪酬达标与薪酬水平</div><div class="card-note">达标率、平均薪酬、均值同比与最大薪酬按科目合并展示</div></div><span class="tag">${salary.rows.length} 项</span></div><div class="standard-note"><b>达标标准</b><span>${salary.standard}</span></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${teacherFoot}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${staffValue}</div><div class="foot">${staffFoot}</div></div></div><div style="margin-top:20px">${renderMergedSalaryRows(d,salary.rows)}</div></div>
     <div class="card flat" style="margin-top:18px"><div class="card-head"><div><div class="card-title">部门结论</div></div></div><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13px">${d.notes.map(n=>`<li style="margin:9px 0">${n}</li>`).join("")}</ul></div>`;
   groupedBars($("#deptSubjectChart"),d.subjects.map(([name,prior,current])=>({name,current,prior})),[{key:"current"},{key:"prior",cls:"pale"}],Math.max(...d.subjects.map(s=>Math.max(s[1],s[2])))*1.12);
 }
