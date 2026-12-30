@@ -70,6 +70,7 @@ table{width:100%;border-collapse:collapse;font-size:12px;min-width:680px}th,td{p
 .dept-hero{display:grid;grid-template-columns:1.2fr repeat(3,.6fr);gap:14px;align-items:stretch}.dept-title{background:var(--green);color:#fff;border-radius:16px;padding:24px}.dept-title .kicker{color:var(--gold-2);font-size:12px;letter-spacing:.1em}.dept-title h3{font-size:26px;margin:9px 0}.dept-title p{margin:0;color:#D7E5DD;font-size:12px}.dept-stat{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:center}.dept-stat span{font-size:12px;color:var(--muted)}.dept-stat strong{font-size:24px;color:var(--green);font-variant-numeric:tabular-nums;line-height:1.3}.dept-stat small{font-size:12px;color:var(--muted)}
 .split-bar{height:26px;display:flex;border-radius:6px;overflow:hidden;background:#eee}.split-bar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:650}.split-bar .course{background:var(--green);color:#fff}.split-bar .hr{background:var(--gold-text);color:#fff}
 .notes{margin-top:22px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12px;line-height:1.8}.notes strong{color:var(--green)}
+.standard-note{display:flex;flex-wrap:wrap;gap:7px 14px;align-items:center;margin:0 0 16px;padding:11px 13px;border:1px solid #D9C99D;border-radius:10px;background:var(--gold-pale);color:#554A2E;font-size:12px}.standard-note b{color:var(--green);font-weight:650}.salary-level-table table{min-width:720px}.salary-group-teacher{border-left:3px solid var(--green)}.salary-group-staff{border-left:3px solid var(--gold)}
 details{margin-top:14px;border:1px solid var(--line);border-radius:10px;background:var(--white)}summary{cursor:pointer;padding:11px 14px;font-size:12px;color:var(--green);font-weight:600}details .table-wrap{border:0;border-top:1px solid var(--line);border-radius:0}
 .drawer-backdrop{position:fixed;inset:0;background:rgba(10,35,26,.42);z-index:150;opacity:0;pointer-events:none;transition:.25s}.drawer-backdrop.open{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;left:0;bottom:0;width:330px;max-width:88vw;background:var(--white);z-index:160;transform:translateX(-100%);transition:.25s;padding:24px;overflow:auto}.drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.drawer-head strong{font-size:16px;color:var(--green)}.close{border:0;background:var(--green-soft);color:var(--green);width:32px;height:32px;border-radius:8px;font-size:20px;line-height:1}.drawer-group{margin:18px 0}.drawer-group>a{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--green);padding:8px 0}.drawer-group>a span{color:var(--gold-text);font-size:12px}.drawer a.sub{display:block;color:var(--muted);font-size:12px;padding:6px 0 6px 27px;border-left:1px solid var(--line);margin-left:5px}.drawer a.sub:hover,.drawer a.sub.active{color:var(--green);border-left:2px solid var(--gold);background:var(--green-pale)}
@@ -274,6 +275,44 @@ const costRows = [
   {type:"人力费",name:"奖金包",budget:504.16,actual:448.56,prior:408.71,payout:88.97,share:3.13,yoy:9.75,adjusted:9.75}
 ];
 
+const salaryLevels={
+  suyang:{name:"素养智学",standard:"小学班课教师 10,000 元/月 · 员工 6,000 元/月",rows:[
+    {group:"教师",name:"小低英语",avg:18369,yoy:5.53,max:38653},
+    {group:"教师",name:"小高英语",avg:30898,yoy:1.47,max:61421},
+    {group:"教师",name:"小学数学",avg:17675,yoy:-4.56,max:35345},
+    {group:"教师",name:"小学语文",avg:13609,yoy:-17.20,max:40112},
+    {group:"教师",name:"小学素质",avg:7977,yoy:1.22,max:10887},
+    {group:"员工",name:"顾问",avg:7623,yoy:-21.58,max:16013},
+    {group:"员工",name:"市场",avg:7356,yoy:4.92,max:9116},
+    {group:"员工",name:"社群",avg:7145,yoy:-9.98,max:7720},
+    {group:"员工",name:"新媒体",avg:6926,yoy:-9.62,max:6954}
+  ]},
+  zhihui:{name:"智慧学习",standard:"初中班课教师 10,000 元/月 · 员工 6,000 元/月",rows:[
+    {group:"教师",name:"初中英语",avg:23814,yoy:-14.96,max:71012},
+    {group:"教师",name:"初中数学",avg:19100,yoy:17.99,max:32047},
+    {group:"教师",name:"初中语文",avg:14876,yoy:-1.28,max:28560},
+    {group:"教师",name:"初中物理",avg:15094,yoy:6.26,max:25850},
+    {group:"员工",name:"顾问",avg:9008,yoy:-5.21,max:19921},
+    {group:"员工",name:"市场",avg:6893,yoy:4.81,max:8193},
+    {group:"员工",name:"社群",avg:7162,yoy:1.12,max:3718},
+    {group:"员工",name:"新媒体",avg:5253,yoy:-32.13,max:5253}
+  ]},
+  gaozhong:{name:"高中部",rows:[
+    {group:"教师",name:"高中英语",avg:26659,yoy:-7.80,max:61673},
+    {group:"教师",name:"高中数学",avg:17909,yoy:-22.84,max:23400},
+    {group:"教师",name:"高中语文",avg:15995,yoy:119.68,max:15995},
+    {group:"教师",name:"高中物理",avg:21232,yoy:-28.41,max:29552},
+    {group:"教师",name:"高中化学",avg:17254,yoy:-5.40,max:27699},
+    {group:"教师",name:"高中生物",avg:12548,yoy:null,max:12548},
+    {group:"教师",name:"高中一对一",avg:8582,yoy:-1.95,max:18957},
+    {group:"员工",name:"顾问",avg:9678,yoy:-5.02,max:18941},
+    {group:"员工",name:"学管",avg:10659,yoy:3.76,max:15122},
+    {group:"员工",name:"市场",avg:6729,yoy:-0.77,max:7697},
+    {group:"员工",name:"社群",avg:8128,yoy:3.13,max:8852},
+    {group:"员工",name:"新媒体",avg:8562,yoy:4.99,max:8562}
+  ]}
+};
+
 function groupedBars(el, data, series, max, unit=""){
   el.innerHTML = data.map(d => `<div class="bar-row"><div class="bar-label">${esc(d.name)}</div><div class="bar-track">${series.map(s => `<div class="bar-lane"><div class="bar-fill ${s.cls||""}" style="width:${Math.max(0,Math.min(100,d[s.key]/max*100))}%"><span class="bar-value">${fmt(d[s.key])}${unit?` ${unit}`:""}</span></div></div>`).join("")}</div></div>`).join("");
 }
@@ -403,6 +442,20 @@ function initDepartmentCostTabs(){
   renderDepartmentCost("suyang");
 }
 
+function salaryLevelTrend(v){
+  if(v===null||v===undefined) return '<span class="muted">—</span>';
+  return `<span class="${v<0?"neg":"pos"}">${v<0?"▼":"▲"} ${Math.abs(v).toFixed(2)}%</span>`;
+}
+function renderSalaryLevelRows(rows){
+  return `<div class="table-wrap salary-level-table"><table><caption class="sr-only">部门平均薪酬、均值同比与最大薪酬，金额单位元每月</caption><thead><tr><th>群体</th><th>科目</th><th>平均薪酬<br>（元/月）</th><th>均值同比</th><th>最大薪酬<br>（元/月）</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="${r.group==="教师"?"salary-group-teacher":"salary-group-staff"}">${r.group}</td><td>${r.name}</td><td><strong>${fmt(r.avg)}</strong></td><td>${salaryLevelTrend(r.yoy)}</td><td>${r.max===null?"—":fmt(r.max)}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function getDepartmentSalaryLevels(key){
+  const staff=salaryLevels.gaozhong.rows.filter(r=>r.group==="员工");
+  if(key==="gaozhongClass") return {rows:[...salaryLevels.gaozhong.rows.filter(r=>r.group==="教师"&&r.name!=="高中一对一"),...staff],standard:"高中班课教师 10,000 元/月 · 员工 6,000 元/月"};
+  if(key==="gaozhong1v1") return {rows:[...salaryLevels.gaozhong.rows.filter(r=>r.group==="教师"&&r.name==="高中一对一"),...staff],standard:"一对一教师 7,500 元/月 · 员工 6,000 元/月"};
+  return {rows:salaryLevels[key].rows,standard:salaryLevels[key].standard};
+}
+
 const departments={
   suyang:{name:"素养智学部",en:"SUYANG",lead:"收入第一支柱，扩编快于增收；教师产能与小学素质薪酬是主要关注点。",revenue:"7,753.0 万",cost:"42.28%",efficiency:"2.37",capacity:"33.12 万",capacityYoY:"−4.7%",teacherCapacity:"48.3 万",teacherYoY:"−10.89%",teachers:"160.40 P",course:2310.96,hr:966.70,adjustedCost:"40.97%",costGrowth:"13.1%",adjustedGrowth:"9.6%",headcountGrowth:"13.7%",subjects:[["小学英语",596719,549380,"86.0%"],["小学语文",550144,329656,"7.5%"],["小学数学",418573,356038,"5.7%"],["小学书法",47764,75560,"0.5%"],["小学科创",67724,61341,"0.3%"]],teacherCompliance:"82.17%",staffCompliance:"85.19%",compliance:[["小低英语",67,55,"82.09%"],["小高英语",55,53,"96.36%"],["小学数学",11,9,"81.82%"],["小学语文",16,10,"62.50%"],["小学素质",8,2,"25.00%"],["顾问",32,25,"78.13%"],["市场",16,15,"93.75%"],["社群",4,4,"100.00%"],["新媒体",2,2,"100.00%"]],notes:["小学英语贡献 86.0% 收入，是绝对支柱；科创与书法合计仅占 0.8%，小样本同比不宜过度解读。","收入 +8.3%、教师加权人数 +21.6%，扩编明显快于增收。","课时课酬 1,730.08 万，占课酬 75%；班均 19.88 → 18.89，同比下降 5.01%。","满班奖方案调整产生课酬差值 54.47 万，对部门成本增速影响 1.88%。"]},
   zhihui:{name:"智慧学习部",en:"ZHIHUI",lead:"收入增速较高，但编制与成本增速更快；初中语文薪酬达标率是主要短板。",revenue:"3,276.2 万",cost:"42.54%",efficiency:"2.35",capacity:"32.24 万",capacityYoY:"−1.7%",teacherCapacity:"54.6 万",teacherYoY:"−2.80%",teachers:"59.97 P",course:898.76,hr:495.08,adjustedCost:"41.40%",costGrowth:"16.2%",adjustedGrowth:"13.1%",headcountGrowth:"15.4%",subjects:[["初中物理",419350,980625,"18.4%"],["初中英语",703975,542102,"49.1%"],["初中数学",448868,437887,"16.7%"],["初中语文",435351,443462,"15.8%"]],teacherCompliance:"79.66%",staffCompliance:"84.85%",compliance:[["初中英语",31,26,"83.87%"],["初中数学",11,10,"90.91%"],["初中语文",10,5,"50.00%"],["初中物理",7,6,"85.71%"],["顾问",22,20,"90.91%"],["市场",7,5,"71.43%"],["社群",3,3,"100.00%"],["新媒体",1,0,"0.00%"]],notes:["初中物理人均产能 98.1 万元为全部门最高，同期 6 P → 当期 6.2 P，由收入 251.6 → 604.7 万拉动。","初中英语占部门收入 49.1%，教师 24 → 29.7 P，收入 1,689.5 → 1,608.2 万，产能同比下降 23.0%。","收入 +13.6%、加权教师人数 +16.8%，略有错配。","满班奖方案调整产生课酬差值 48.53 万，对成本增速影响 4.05%；班均 19.28 → 17.99，同比下降6.7%。"]},
@@ -411,6 +464,7 @@ const departments={
 };
 function renderDept(key){
   const d=departments[key]; const total=d.course+d.hr;
+  const salary=getDepartmentSalaryLevels(key);
   const teacherFoot=d.teacherScope?`${d.teacherScope} · ${d.teacherMet}/${d.teacherTotal} 人达标`:d.name+"教师群体";
   const staffValue=d.staffCompliance||"未拆分";
   const staffFoot=d.staffNote||d.name+"员工群体";
@@ -419,7 +473,9 @@ function renderDept(key){
     <div class="dept-hero"><div class="dept-title"><div class="kicker">${d.en}</div><h3>${d.name}</h3><p>${d.lead}</p></div><div class="dept-stat"><span>收入</span><strong>${d.revenue}</strong><small>半财年累计</small></div><div class="dept-stat"><span>人工成本占收比</span><strong>${d.cost}</strong><small>剔除后 ${d.adjustedCost}</small></div><div class="dept-stat"><span>人效</span><strong>${d.efficiency}</strong><small>收入 ÷ 人工成本</small></div></div>
     <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">教师产能 · 按学科对照</div><div class="card-note">加权 ${d.teacherCapacity} · 同比 ${d.teacherYoY} · ${d.teachers}</div></div><span class="tag">元/人</span></div><div class="legend"><span><i class="swatch"></i>本期</span><span><i class="swatch pale"></i>同期</span></div><div id="deptSubjectChart" class="grouped bar-rows"></div>${d.subjects.length===1?'<div class="callout">高中一对一仅有一个汇总学科口径。</div>':''}</div>
     <div class="card flat"><div class="card-head"><div><div class="card-title">人力成本结构</div><div class="card-note">成本增速 ${d.costGrowth} · 剔除后 ${d.adjustedGrowth} · 编制增速 ${d.headcountGrowth}</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">课酬合计</div><div class="value">${fmt(d.course,2)} 万</div><div class="foot">占部门收入 ${(d.course/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div><div class="mini-kpi"><div class="label">人力费合计</div><div class="value">${fmt(d.hr,2)} 万</div><div class="foot">占部门收入 ${(d.hr/parseFloat(d.revenue.replace(/[^\d.]/g,""))*100).toFixed(2)}%</div></div></div><div class="split-bar" style="margin-top:16px"><span class="course" style="width:${d.course/total*100}%">课酬 ${(d.course/total*100).toFixed(1)}%</span><span class="hr" style="width:${d.hr/total*100}%">人力费 ${(d.hr/total*100).toFixed(1)}%</span></div><div class="callout"><strong>诊断：</strong>${d.notes[0]}</div></div></div>
-    <div class="grid-2" style="margin-top:18px"><div class="card"><div class="card-head"><div><div class="card-title">薪酬达标 · 教师 / 员工</div><div class="card-note">不含管理者 · 达标人数 / 群体人数</div></div></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${teacherFoot}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${staffValue}</div><div class="foot">${staffFoot}</div></div></div><div class="bar-rows" style="margin-top:18px">${d.compliance.map(([name,num,met,rate])=>`<div class="bar-row"><div class="bar-label">${name}</div><div class="bar-track"><div class="bar-fill" style="width:${parseFloat(rate)}%"><span class="bar-value">${rate} · ${met}/${num}</span></div></div></div>`).join("")}</div></div><div class="card flat"><div class="card-head"><div><div class="card-title">部门结论</div></div></div><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13px">${d.notes.map(n=>`<li style="margin:9px 0">${n}</li>`).join("")}</ul></div></div>`;
+    <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">薪酬达标 · 教师 / 员工</div><div class="card-note">不含管理者 · 达标人数 / 群体人数</div></div></div><div class="standard-note"><b>达标标准</b><span>${salary.standard}</span></div><div class="kpi-grid" style="grid-template-columns:1fr 1fr"><div class="mini-kpi"><div class="label">教师达标率</div><div class="value">${d.teacherCompliance}</div><div class="foot">${teacherFoot}</div></div><div class="mini-kpi"><div class="label">员工达标率</div><div class="value">${staffValue}</div><div class="foot">${staffFoot}</div></div></div><div class="bar-rows" style="margin-top:18px">${d.compliance.map(([name,num,met,rate])=>`<div class="bar-row"><div class="bar-label">${name}</div><div class="bar-track"><div class="bar-fill" style="width:${parseFloat(rate)}%"><span class="bar-value">${rate} · ${met}/${num}</span></div></div></div>`).join("")}</div></div>
+    <div class="card" style="margin-top:18px"><div class="card-head"><div><div class="card-title">薪酬水平 · 平均薪酬 / 同比 / 最大值</div><div class="card-note">按科目展示 · 金额单位：元/月</div></div><span class="tag">${salary.rows.length} 项</span></div>${renderSalaryLevelRows(salary.rows)}</div>
+    <div class="card flat" style="margin-top:18px"><div class="card-head"><div><div class="card-title">部门结论</div></div></div><ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13px">${d.notes.map(n=>`<li style="margin:9px 0">${n}</li>`).join("")}</ul></div>`;
   groupedBars($("#deptSubjectChart"),d.subjects.map(([name,prior,current])=>({name,current,prior})),[{key:"current"},{key:"prior",cls:"pale"}],Math.max(...d.subjects.map(s=>Math.max(s[1],s[2])))*1.12);
 }
 
